@@ -1,0 +1,336 @@
+{
+  "title": "Operating Systems - AI Deep Thinking Model",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "During the computer startup (boot) process, what is the exact sequence of actions after the power button is pressed?",
+      "options": [
+        "The bootstrap loader runs POST, then BIOS loads the kernel into RAM, and the kernel locates a bootable disk.",
+        "Firmware in ROM (BIOS) runs POST, locates a bootable storage device and loads the bootstrap loader from ROM, and the bootloader loads the OS kernel from the hard disk into RAM.",
+        "The OS kernel runs POST from RAM, loads system programs, and initializes the firmware in ROM.",
+        "The bootstrap loader initializes memory management, then BIOS performs POST and starts user applications."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Firmware in ROM (BIOS) runs POST first, locates a bootable device, loads the bootstrap loader from ROM into memory, and then the bootloader loads the OS kernel from the hard disk into RAM."
+    },
+    {
+      "question": "In Mixed-Language Implementation of modern operating systems, which programming languages are typically used for the lowest-level hardware control and the core kernel respectively?",
+      "options": [
+        "C for hardware control, and C++ for the kernel",
+        "Assembly for hardware control, and C for the kernel",
+        "Python for hardware control, and Assembly for the kernel",
+        "Assembly for hardware control, and C++ for the kernel"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] In mixed-language OS implementation, Assembly is used for lowest-level hardware control, C is used for the kernel, and C/C++/Python/Perl/Shell Scripts are used for system utilities."
+    },
+    {
+      "question": "Which of the following pairs represents examples of operating systems using the Layered Approach?",
+      "options": [
+        "MS-DOS and Linux",
+        "MINIX 3 and QNX",
+        "THE Operating System and Android",
+        "Solaris and macOS"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] The Layered Approach examples in the course are THE Operating System (designed by Edsger Dijkstra) and Android. MS-DOS is Simple, MINIX 3/QNX are Microkernel, Solaris/Linux are Modular, and macOS/Windows are Hybrid."
+    },
+    {
+      "question": "Why is the Modular Structure considered more efficient than the Microkernel Structure and more flexible than the Layered Structure?",
+      "options": [
+        "Modules run completely in user space and can only invoke the layer directly below them.",
+        "Modules do not need to invoke message passing to communicate, and any module can call any other module.",
+        "Modules remove the core kernel completely and rebuild the OS automatically on every call.",
+        "Modules prevent direct hardware access by forcing every call through ROM BIOS drivers."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] Modular structure is more efficient than microkernels because modules do not require message passing to communicate, and more flexible than layers because any module can call any other module."
+    },
+    {
+      "question": "Which of the following is considered a DISADVANTAGE of a Time-Sharing Operating System?",
+      "options": [
+        "Duplication of software",
+        "Increased CPU idle time",
+        "Problems of reliability and security of user programs and data",
+        "Complete lack of user interaction"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Avoiding duplication of software, quick response, and reducing CPU idle time are advantages of time-sharing systems, whereas reliability problems and security of user programs and data are its disadvantages."
+    },
+    {
+      "question": "What is the key difference between Symmetric Multiprocessing (SMP) and Asymmetric Multiprocessing (AMP)?",
+      "options": [
+        "In SMP all processors share equal responsibilities, whereas in AMP one processor controls the others.",
+        "In SMP one processor controls the others, whereas in AMP all processors share equal responsibilities.",
+        "SMP runs on networked independent computers, whereas AMP runs on a single processor core.",
+        "SMP guarantees hard real-time deadlines, whereas AMP is used only for batch punch-card jobs."
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] In Symmetric Multiprocessing (SMP), all processors share equal responsibilities; in Asymmetric Multiprocessing (AMP), one master processor controls the others."
+    },
+    {
+      "question": "Which scheduler REDUCES the degree of multiprogramming and is specifically a part of Time-Sharing systems?",
+      "options": [
+        "Long-Term Scheduler",
+        "Short-Term Scheduler",
+        "Medium-Term Scheduler",
+        "Job Scheduler"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 4] The Medium-Term Scheduler (process swapping scheduler) reduces the degree of multiprogramming and is a part of time-sharing systems. The Long-Term Scheduler controls the degree of multiprogramming and is absent or minimal in time-sharing systems."
+    },
+    {
+      "question": "In the Process State Transition diagram, which state transition occurs when a running process is interrupted by the operating system?",
+      "options": [
+        "Running to Waiting",
+        "Running to Ready",
+        "Running to Terminated",
+        "Ready to Waiting"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] An interrupt moves a process from Running back to Ready. Moving from Running to Waiting occurs only on an I/O or event wait."
+    },
+    {
+      "question": "In UNIX process creation, what is the role of fork() and exec(), and what value does fork() return to the child process?",
+      "options": [
+        "fork() replaces memory with a new program and returns pid > 0 to the child; exec() duplicates the parent process.",
+        "fork() creates a new duplicate process and returns pid = 0 to the child; exec() replaces the process memory space with a new program.",
+        "fork() terminates the child process and returns pid = 0; exec() makes the parent wait until termination.",
+        "fork() creates a new process and returns pid > 0 to the child; exec() links the child to the job queue."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] In UNIX, fork() creates a duplicate child process returning pid = 0 to the child (and pid > 0 to the parent). exec() is used after fork() to replace the process memory space with a new program."
+    },
+    {
+      "question": "What is the phenomenon called when terminating a parent process forces the operating system to terminate all of its children, grandchildren, and descendants?",
+      "options": [
+        "Context switching",
+        "Process cooperation",
+        "Cascading termination",
+        "Race condition"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] Cascading termination occurs when the OS does not allow child processes to continue after their parent exits, automatically terminating all children and descendants."
+    },
+    {
+      "question": "Two cooperating processes P1 and P2 access the same shared variable x = 5 concurrently without synchronization: P1 adds 3 to x, while P2 multiplies x by 2. Why is this situation called a Race Condition?",
+      "options": [
+        "Because both processes are permanently blocked waiting for each other's resources.",
+        "Because the final value of x depends on the order in which the processes execute.",
+        "Because shared memory is always slower than message passing for numeric data.",
+        "Because the operating system terminates whichever process finishes second."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] A race condition occurs when multiple processes access and modify shared data concurrently and the final result depends on their execution order."
+    },
+    {
+      "question": "Which of the following components are NOT shared among threads belonging to the same process (each thread maintains its own private copy)?",
+      "options": [
+        "Code section and Data section",
+        "Open files and Data section",
+        "Stack and Registers (including Program Counter)",
+        "Code section and Stack"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Threads within the same process share code, data, and open files, while each thread has its own private Stack (local variables and function calls) and Registers (including the Program Counter)."
+    },
+    {
+      "question": "What is the exact distinction between Concurrency and Parallelism?",
+      "options": [
+        "Concurrency means multiple tasks are actually active at the exact same time, while parallelism means they are only logically active.",
+        "Concurrency means multiple tasks are logically active at one time, while parallelism means multiple tasks are actually active at one time.",
+        "Concurrency requires multiple CPU cores, while parallelism can occur on a single CPU core.",
+        "Concurrency applies only to kernel threads, while parallelism applies only to user threads."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Concurrency means multiple tasks are logically active at one time (possible on a single core via switching), whereas parallelism means multiple tasks are physically/actually executing at the same time on multiple cores."
+    },
+    {
+      "question": "A web server handling multiple client requests using separate threads is an example of ..............., whereas distributing elements of two large arrays across multiple processors to add them simultaneously is an example of ...............",
+      "options": [
+        "Data parallelism ; Task parallelism",
+        "Task parallelism ; Data parallelism",
+        "Many-to-One mapping ; One-to-One mapping",
+        "Asymmetric multiprocessing ; Symmetric multiprocessing"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Breaking an application into smaller concurrent tasks (like web server threads) is Task Parallelism; dividing data elements across processors (like adding two large arrays) is Data Parallelism."
+    },
+    {
+      "question": "In which multithreading mapping model does one thread performing a blocking operation cause all other threads in the process to block, preventing parallel execution on multicore systems?",
+      "options": [
+        "One-to-One Model",
+        "Many-to-Many Model",
+        "Many-to-One Model",
+        "Two-Level Model"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] In the Many-to-One model (e.g., Solaris Green Threads), many user threads map to a single kernel thread, so one blocking call blocks all threads and only one thread can access the kernel at a time."
+    },
+    {
+      "question": "Which multithreading model is similar to the Many-to-Many model, except that it also allows a specific user thread to be bound directly to a kernel thread?",
+      "options": [
+        "One-to-One Model",
+        "Many-to-One Model",
+        "Two-Level Model",
+        "POSIX Pthreads Model"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] The Two-Level model multiplexes many user threads to many kernel threads like M:M, while also allowing a user thread to be bound directly to a single kernel thread."
+    },
+    {
+      "question": "In Processor Management, what is the name of the system program responsible for keeping track of all processes?",
+      "options": [
+        "Memory Management Unit",
+        "Traffic Controller",
+        "Bootstrap Loader",
+        "I/O Controller"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] In processor management, the program responsible for keeping track of all processes is called the Traffic Controller."
+    },
+    {
+      "question": "Which CPU scheduling criterion measures the time from submitting a request until the system produces the FIRST response (rather than total completion)?",
+      "options": [
+        "Turnaround Time",
+        "Waiting Time",
+        "Response Time",
+        "Throughput"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Response Time is the time from submission until the first response is produced. Turnaround Time measures submission until full completion, and Waiting Time measures time spent waiting in the ready queue."
+    },
+    {
+      "question": "Which CPU scheduling algorithm is mathematically optimal because it gives the minimum average waiting time for a given set of processes?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Shortest-Job-First (SJF)",
+        "Round Robin (RR)",
+        "Non-Preemptive Priority Scheduling"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Shortest-Job-First (SJF) is optimal because moving shorter processes before longer ones yields the minimum average waiting time."
+    },
+    {
+      "question": "Consider four processes with Arrival Times (AT) and Burst Times (BT): P1 (AT=0, BT=7), P2 (AT=2, BT=4), P3 (AT=4, BT=1), P4 (AT=5, BT=4). Using Preemptive SJF (Shortest-Remaining-Time-First), what is the Average Waiting Time?",
+      "options": [
+        "3 ms",
+        "4 ms",
+        "5.5 ms",
+        "7 ms"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 7] SRTF Gantt order: P1(0-2), P2(2-4), P3(4-5), P2(5-7), P4(7-11), P1(11-16). Completion times: P1=16, P2=7, P3=5, P4=11. TAT = CT - AT: P1=16, P2=5, P3=1, P4=6. WT = TAT - BT: P1=9, P2=1, P3=0, P4=2. Average WT = (9+1+0+2)/4 = 3 ms."
+    },
+    {
+      "question": "Three processes are scheduled using FCFS: P1 (AT=2 ms, BT=3 ms), P2 (AT=4 ms, BT=5 ms), and P3 (AT=12 ms, BT=4 ms). What is the CPU Utilization from t = 0 until all processes finish?",
+      "options": [
+        "100%",
+        "85%",
+        "75%",
+        "60%"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 7] Gantt chart: Idle(0-2), P1(2-5), P2(5-10), Idle(10-12), P3(12-16). Total CPU Busy Time = 3+5+4 = 12 ms; Total Elapsed Time = 16 ms. CPU Utilization = (12 / 16) * 100 = 75%."
+    },
+    {
+      "question": "In Priority Scheduling, what is the problem where low-priority processes may wait indefinitely for the CPU, and what technique is used to solve it?",
+      "options": [
+        "Deadlock ; solved by Compaction",
+        "Starvation ; solved by Aging",
+        "External Fragmentation ; solved by Swapping",
+        "Race Condition ; solved by Mutual Exclusion"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] Priority scheduling suffers from Starvation (low-priority processes never getting the CPU). The solution is Aging, which gradually increases the priority of waiting processes over time."
+    },
+    {
+      "question": "Three processes all arrive at t = 0 with Burst Times: P1 = 5 ms, P2 = 4 ms, and P3 = 3 ms. Using Round Robin scheduling with Time Quantum = 2 ms, what is the Average Waiting Time?",
+      "options": [
+        "5 ms",
+        "6 ms",
+        "7 ms",
+        "11 ms"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 8] RR Gantt chart: P1(0-2), P2(2-4), P3(4-6), P1(6-8), P2(8-10), P3(10-11), P1(11-12). Completion/TAT: P1=12, P2=10, P3=11. WT = TAT - BT: P1=7, P2=6, P3=8. Average WT = (7+6+8)/3 = 7 ms."
+    },
+    {
+      "question": "Suppose main memory has free holes in the following order: 200 KB, 500 KB, 300 KB, and 600 KB. If a process requesting 250 KB arrives, which hole is allocated under First-Fit, Best-Fit, and Worst-Fit respectively?",
+      "options": [
+        "300 KB, 500 KB, 600 KB",
+        "500 KB, 300 KB, 600 KB",
+        "500 KB, 600 KB, 300 KB",
+        "200 KB, 300 KB, 600 KB"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] First-Fit picks the first hole >= 250 KB (500 KB); Best-Fit picks the smallest hole >= 250 KB (300 KB); Worst-Fit picks the largest available hole (600 KB)."
+    },
+    {
+      "question": "Which technique solves External Fragmentation by combining scattered small free holes into one large contiguous block of memory?",
+      "options": [
+        "Aging",
+        "Compaction",
+        "Relocation",
+        "Preemption"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Compaction resolves external fragmentation by shuffling memory contents to place all free memory together in one large block."
+    },
+    {
+      "question": "In Virtual Memory, physical memory is divided into fixed-sized blocks called ..............., logical memory is divided into equal-sized blocks called ..............., and the ............... maps page numbers to frame numbers.",
+      "options": [
+        "Pages ; Frames ; MMU",
+        "Frames ; Pages ; Paging Table",
+        "Holes ; Partitions ; Limit Register",
+        "Sectors ; Tracks ; Relocation Register"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Physical memory is divided into Frames, logical memory is divided into Pages of the same size, and the Paging Table maps each Page Number to a Frame Number."
+    },
+    {
+      "question": "In a Resource-Allocation Graph (RAG), if the graph contains a cycle and every resource type involved has MULTIPLE instances, what can be concluded?",
+      "options": [
+        "The system is definitely in a deadlock state.",
+        "The system definitely has no deadlock.",
+        "There is a possibility of deadlock, so further analysis is required.",
+        "A cycle cannot exist when resource types have multiple instances."
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] No cycle means no deadlock. A cycle with a single instance per resource type guarantees deadlock, whereas a cycle with multiple instances per resource type indicates only a possibility of deadlock."
+    },
+    {
+      "question": "Which deadlock prevention approach suffers from low resource utilization and possible starvation, and which approach assigns a fixed ordering (e.g., R1 < R2 < R3) to resources?",
+      "options": [
+        "Preventing Hold and Wait ; Preventing Circular Wait",
+        "Preventing Mutual Exclusion ; Preventing No Preemption",
+        "Preventing Circular Wait ; Preventing Hold and Wait",
+        "Preventing No Preemption ; Preventing Mutual Exclusion"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 10] Preventing Hold and Wait (requesting all resources before execution) causes low resource utilization and possible starvation. Preventing Circular Wait assigns a strict ordering to resources."
+    },
+    {
+      "question": "Which of the following statements about Deadlock Handling and Avoidance is TRUE?",
+      "options": [
+        "An unsafe state always guarantees that a deadlock has already occurred.",
+        "Banker's Algorithm is used for single-instance resources, while the Resource-Allocation Graph algorithm is used for multiple instances.",
+        "A safe state guarantees no deadlock, an unsafe state means a possibility of deadlock, and Banker's Algorithm handles multiple instances per resource type.",
+        "Most modern operating systems, including UNIX, strictly use Deadlock Avoidance for every resource request."
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] A safe state guarantees no deadlock; an unsafe state only means deadlock is possible. Banker's Algorithm handles multiple instances (RAG handles single instances), and most OSs including UNIX simply ignore deadlocks."
+    },
+    {
+      "question": "Which of the following statements is TRUE regarding Device Management and Secondary Storage?",
+      "options": [
+        "Positioning time equals Seek Time plus Rotational Latency, and Sector 0 is located on the outermost cylinder of a magnetic disk.",
+        "Positioning time equals Transfer Rate plus Disk Bandwidth, and Sector 0 is located on the innermost cylinder.",
+        "Device drivers are hardware components that track all devices, while I/O controllers are software modules.",
+        "SSDs have higher seek time and rotational latency than HDDs because they use semiconductor flash memory."
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 11] Positioning (random-access) time = Seek Time + Rotational Latency, and Sector 0 is the first sector of the first track on the outermost cylinder. Device drivers are software, I/O controllers are hardware, and SSDs have no seek time or rotational latency."
+    }
+  ]
+}

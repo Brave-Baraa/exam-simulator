@@ -1,0 +1,62 @@
+[
+  {
+    "id": "operating-systems",
+    "name": "Operating Systems",
+    "models": [
+      {
+        "id": "os-quiz1",
+        "tag": "Quiz 1",
+        "title": "Quiz 1",
+        "description": "Official Dr. Quiz 1 questions for Operating Systems.",
+        "file": "data/operating-systems/quiz1.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "Full Quiz",
+        "shuffle": false
+      },
+      {
+        "id": "os-quiz2",
+        "tag": "Quiz 2",
+        "title": "Quiz 2",
+        "description": "Official Dr. Quiz 2 questions for Operating Systems.",
+        "file": "data/operating-systems/quiz2.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "Full Quiz",
+        "shuffle": false
+      },
+      {
+        "id": "os-midterm",
+        "tag": "Midterm",
+        "title": "Midterm Exam",
+        "description": "Official Midterm exam model for Operating Systems.",
+        "file": "data/operating-systems/midterm.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "Full Midterm",
+        "shuffle": false
+      },
+      {
+        "id": "os-mixed-bank",
+        "tag": "Mixed Bank",
+        "title": "Mixed Exam Simulator (30 Qs)",
+        "description": "Draws 30 random questions from Quiz 1, Quiz 2, and Midterm every attempt.",
+        "type": "mixed",
+        "sources": [
+          "data/operating-systems/quiz1.json",
+          "data/operating-systems/quiz2.json",
+          "data/operating-systems/midterm.json"
+        ],
+        "count": 30,
+        "durationMinutes": 120
+      },
+      {
+        "id": "os-ai-deep",
+        "tag": "AI Deep Thinking",
+        "title": "AI Deep Thinking Model",
+        "description": "Deep conceptual and analytical questions covering Quiz 1, Quiz 2, and Midterm topics.",
+        "file": "data/operating-systems/ai-deep.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "30 Questions",
+        "shuffle": true
+      }
+    ]
+  }
+]

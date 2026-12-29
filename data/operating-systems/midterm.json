@@ -1,0 +1,435 @@
+{
+  "title": "Operating Systems - Midterm Exam",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "Which type of operating system keeps multiple programs in main memory and switches the CPU to another program when the current program waits for I/O?",
+      "options": [
+        "Batch OS",
+        "Multiprogramming OS",
+        "Multiprocessing OS",
+        "Real-Time OS"
+      ],
+      "answer": 1,
+      "explanation": "A Multiprogramming OS holds multiple programs in RAM and switches the CPU whenever the active process waits for I/O."
+    },
+    {
+      "question": "The objective of a multiprogramming batch operating system is to:",
+      "options": [
+        "Maximize processor utilization",
+        "Minimize response time",
+        "Reduce the load on the host computer",
+        "None of the mentioned"
+      ],
+      "answer": 0,
+      "explanation": "Multiprogramming batch systems focus on maximizing CPU utilization, unlike time-sharing systems which minimize response time."
+    },
+    {
+      "question": "Which type of operating system structure is used by Linux?",
+      "options": [
+        "Simple Structure",
+        "Modular Structure",
+        "Microkernel Structure",
+        "Hybrid Structure"
+      ],
+      "answer": 1,
+      "explanation": "Linux uses a Modular Structure with loadable kernel modules."
+    },
+    {
+      "question": "............... manages a collection of independent, networked computers and makes them look and act to the user like a single, unified computer.",
+      "options": [
+        "Mobile OS",
+        "Multiprocessing OS",
+        "Distributed OS",
+        "Network OS"
+      ],
+      "answer": 2,
+      "explanation": "A Distributed OS presents a collection of independent networked computers as a single unified system."
+    },
+    {
+      "question": "............... is a program that manages a computer's hardware and software resources and acts as an intermediary between the user and the computer hardware.",
+      "options": [
+        "Device drivers",
+        "Resource Manager",
+        "Application Program",
+        "Operating System"
+      ],
+      "answer": 3,
+      "explanation": "By definition, an Operating System manages hardware and software resources and acts as the intermediary between the user and hardware."
+    },
+    {
+      "question": "Which component loads the operating system kernel from the hard disk into RAM?",
+      "options": [
+        "ROM",
+        "Systems programs",
+        "bootstrap loader",
+        "kernel loader"
+      ],
+      "answer": 2,
+      "explanation": "During the boot process, the bootstrap loader (bootloader) loads the OS kernel from secondary storage (hard disk) into RAM."
+    },
+    {
+      "question": "Which of the following methods can be used to implement and design an operating system?",
+      "options": [
+        "Assembly Language",
+        "System Programming Languages",
+        "Web Programming Languages",
+        "A and B"
+      ],
+      "answer": 3,
+      "explanation": "OS implementation methodologies include Assembly Language, System Programming Languages, Modern Languages, Mixed-Language Implementation, and Emulation."
+    },
+    {
+      "question": "............... guarantee that critical tasks are completed on time, and missing a deadline is unacceptable.",
+      "options": [
+        "Hard real-time systems",
+        "Soft real-time systems",
+        "Time sharing system",
+        "Batch system"
+      ],
+      "answer": 0,
+      "explanation": "Hard real-time systems strictly guarantee that critical tasks finish within fixed time limits; missing a deadline causes failure."
+    },
+    {
+      "question": "............... contains the executable instructions of a process in memory.",
+      "options": [
+        "Data Section",
+        "Heap Section",
+        "Text Section",
+        "Instruction section"
+      ],
+      "answer": 2,
+      "explanation": "The Text Section (code segment) holds the compiled executable instructions of a process."
+    },
+    {
+      "question": "............... selects processes from the process pool (job queue) and loads them into memory.",
+      "options": [
+        "Long term scheduler",
+        "Short term scheduler",
+        "Medium term scheduler",
+        "CPU scheduler"
+      ],
+      "answer": 0,
+      "explanation": "The Long-Term Scheduler (job scheduler) selects processes from the job pool and loads them into memory for execution."
+    },
+    {
+      "question": "............... is the mechanism of saving and restoring the state of a process in its Process Control Block (PCB) so that its execution can resume from the same point later.",
+      "options": [
+        "Interprocess Communication",
+        "Context Switch",
+        "Process Cooperation",
+        "PCB Storage"
+      ],
+      "answer": 1,
+      "explanation": "Context switching saves the current process state in its PCB and reloads the saved state of the next process from its PCB."
+    },
+    {
+      "question": "Which of the following is an advantage of shared memory over message passing?",
+      "options": [
+        "It is easier to implement",
+        "It provides faster communication",
+        "It is more suitable for exchanging smaller amounts of data",
+        "All of the mentioned"
+      ],
+      "answer": 1,
+      "explanation": "Shared memory provides faster communication. Being easier to implement and suited for smaller amounts of data are advantages of message passing."
+    },
+    {
+      "question": "Which of the following situations may cause a parent process to terminate its child process?",
+      "options": [
+        "The child has exceeded its allocated resources.",
+        "The task assigned to the child is no longer required.",
+        "The parent process is terminating.",
+        "All of the mentioned"
+      ],
+      "answer": 3,
+      "explanation": "A parent may terminate a child if the child exceeds allocated resources, its task is no longer needed, or the parent itself is exiting (cascading termination)."
+    },
+    {
+      "question": "Which type of operating system structure is used by modern versions of Microsoft Windows?",
+      "options": [
+        "Simple Structure",
+        "Modular Structure",
+        "Microkernel Structure",
+        "Hybrid Structure"
+      ],
+      "answer": 3,
+      "explanation": "Modern Microsoft Windows uses a Hybrid Structure combining monolithic, microkernel, and modular features."
+    },
+    {
+      "question": "............... is an operating system that runs on a server and provides services to connected computers.",
+      "options": [
+        "Mobile OS",
+        "Multiprocessing OS",
+        "Server OS",
+        "Network OS"
+      ],
+      "answer": 3,
+      "explanation": "A Network Operating System runs on a server to manage and provide shared services to networked computers."
+    },
+    {
+      "question": "Which of the following is the main advantage of a Multiprocessing Operating System?",
+      "options": [
+        "Increased throughput",
+        "Avoids duplication of software",
+        "A user at one site may be able to use the resources available at another",
+        "All of the mentioned"
+      ],
+      "answer": 0,
+      "explanation": "Multiprocessing systems increase throughput and performance by utilizing multiple CPUs or cores."
+    },
+    {
+      "question": "In ..............., the kernel consists of a set of core components and can link additional services as needed.",
+      "options": [
+        "Simple Structure",
+        "Modular Structure",
+        "Microkernel Structure",
+        "Layered Structure"
+      ],
+      "answer": 1,
+      "explanation": "Modular structure keeps core components in the kernel and dynamically links extra services via modules."
+    },
+    {
+      "question": "What is the primary function of an operating system?",
+      "options": [
+        "To create application programs.",
+        "To manage and coordinate computer resources.",
+        "To design computer hardware",
+        "All of the mentioned"
+      ],
+      "answer": 1,
+      "explanation": "The operating system's primary role is to manage and coordinate the use of hardware and software resources."
+    },
+    {
+      "question": "............... is the core part of an operating system that contains the essential functions required for the computer to operate.",
+      "options": [
+        "Kernel",
+        "User-level components",
+        "Systems programs",
+        "Application programs"
+      ],
+      "answer": 0,
+      "explanation": "The kernel is the core component of the OS that stays in RAM continuously to perform essential system tasks."
+    },
+    {
+      "question": "In ..............., the operating system is implemented as a single program with little or no modular separation.",
+      "options": [
+        "Simple structure",
+        "Layered Structure",
+        "Microkernel Structure",
+        "Modular Structure"
+      ],
+      "answer": 0,
+      "explanation": "Simple structure systems (such as MS-DOS) have no well-defined modular separation and allow components to directly access one another."
+    },
+    {
+      "question": "In the Solaris operating system, ............... is responsible for handling process input/output (I/O) data for communication.",
+      "options": [
+        "Streams modules",
+        "System calls",
+        "Miscellaneous Module",
+        "Device drivers"
+      ],
+      "answer": 0,
+      "explanation": "In Solaris, Streams modules process I/O data for communication."
+    },
+    {
+      "question": "Which part of a process contains temporary data such as return addresses and local variables?",
+      "options": [
+        "Text Section",
+        "Stack section",
+        "Data section",
+        "Heap"
+      ],
+      "answer": 1,
+      "explanation": "The Stack section stores temporary data including function parameters, return addresses, and local variables."
+    },
+    {
+      "question": "Which process state indicates that a process is waiting to be assigned to the CPU?",
+      "options": [
+        "New",
+        "Ready",
+        "Running",
+        "Waiting"
+      ],
+      "answer": 1,
+      "explanation": "A process in the Ready state is loaded in memory and waiting to be assigned to a processor by the scheduler."
+    },
+    {
+      "question": "............... is a mechanism that allows processes to exchange data and information.",
+      "options": [
+        "Interprocess Communication",
+        "Context Switch",
+        "Process Cooperation",
+        "Process Control Block"
+      ],
+      "answer": 0,
+      "explanation": "Interprocess Communication (IPC) provides mechanisms (shared memory and message passing) for cooperating processes to exchange data."
+    },
+    {
+      "question": "............... is a process synchronization technique that ensures only one process can access a shared resource or critical section at a time.",
+      "options": [
+        "Mutual Exclusion",
+        "Condition Variables",
+        "Atomicity",
+        "Race Condition"
+      ],
+      "answer": 0,
+      "explanation": "Mutual Exclusion guarantees that only one process at a time can enter its critical section or access a shared resource."
+    },
+    {
+      "question": "Which of the following is NOT a component of the Process Control Block (PCB)?",
+      "options": [
+        "Process State",
+        "Program Counter",
+        "CPU Scheduling Information",
+        "Process instruction and data"
+      ],
+      "answer": 3,
+      "explanation": "The PCB stores metadata about a process (state, program counter, registers, scheduling, memory, accounting, I/O status), not the actual instructions and data."
+    },
+    {
+      "question": "Solaris is an example of which type of operating system structure?",
+      "options": [
+        "Simple Structure",
+        "Modular Structure",
+        "Microkernel Structure",
+        "Hybrid Structure"
+      ],
+      "answer": 1,
+      "explanation": "Solaris is organized around a core kernel with seven types of loadable kernel modules (Modular Structure)."
+    },
+    {
+      "question": "The objective of a time-sharing operating system is to:",
+      "options": [
+        "Eliminate the need for CPU scheduling.",
+        "Minimize response time",
+        "Reduce the load on the host computer",
+        "None of the mentioned"
+      ],
+      "answer": 1,
+      "explanation": "Time-sharing systems aim to minimize response time for interactive users."
+    },
+    {
+      "question": "In which type of real-time system are critical tasks given higher priority, but missing a deadline does not necessarily cause system failure?",
+      "options": [
+        "Hard real-time systems",
+        "Soft real-time systems",
+        "Batch real-time systems",
+        "Task real-time systems"
+      ],
+      "answer": 1,
+      "explanation": "Soft real-time systems prioritize critical tasks while allowing occasional deadline misses."
+    },
+    {
+      "question": "In a ..............., each user prepares a job using an offline device, such as a punch-card, and submits it to the computer operator.",
+      "options": [
+        "Batch OS",
+        "Time-Sharing OS",
+        "Multiprocessing OS",
+        "Real-Time OS"
+      ],
+      "answer": 0,
+      "explanation": "Batch OS users prepare jobs offline (like punch cards) and submit them to the operator without direct interaction."
+    },
+    {
+      "question": "Which of the following is the best definition of a resource in an operating system?",
+      "options": [
+        "A physical component managed by the operating system.",
+        "A logical entity allocated to processes as needed.",
+        "Application programs that perform specific tasks.",
+        "A and B"
+      ],
+      "answer": 3,
+      "explanation": "A resource is defined as any physical or logical entity managed by the OS and allocated to processes as needed."
+    },
+    {
+      "question": "............... is used to run an operating system on non-native hardware.",
+      "options": [
+        "Assembly Language",
+        "Modern Languages",
+        "Emulation",
+        "All of the mentioned"
+      ],
+      "answer": 2,
+      "explanation": "Emulation allows an operating system to run on non-native hardware, useful for testing and development despite lower performance."
+    },
+    {
+      "question": "What is an operating system structure?",
+      "options": [
+        "The services provided by the operating system.",
+        "The organization of an operating system and how its components interact.",
+        "The interface between the user and the operating system",
+        "All of the mentioned"
+      ],
+      "answer": 1,
+      "explanation": "Operating System Structure refers to how an OS is organized and how its components interact to manage hardware and provide services."
+    },
+    {
+      "question": "............... structures the operating system by removing all nonessential components from the kernel and implementing them as system and user-level programs.",
+      "options": [
+        "Simple Structure",
+        "Layered Structure",
+        "Microkernel Structure",
+        "Modular Structure"
+      ],
+      "answer": 2,
+      "explanation": "Microkernels minimize kernel size by moving nonessential services into user space, communicating via message passing."
+    },
+    {
+      "question": "The advantages of distributed systems include ...............",
+      "options": [
+        "Reduction of the load on the host computer.",
+        "Centralized management of users, security, and resources.",
+        "Avoidance of software duplication.",
+        "All of the mentioned"
+      ],
+      "answer": 0,
+      "explanation": "Reducing load on the host computer is an advantage of distributed systems. Option B is an advantage of Network OS, and Option C is an advantage of Time-Sharing OS."
+    },
+    {
+      "question": "............... section of a process's memory is used for dynamic memory allocation during runtime.",
+      "options": [
+        "Data",
+        "Stack",
+        "Heap",
+        "Text"
+      ],
+      "answer": 2,
+      "explanation": "The Heap section provides memory dynamically allocated to a process during its runtime."
+    },
+    {
+      "question": "The ............... queue contains all processes residing in main memory that are ready and waiting to execute.",
+      "options": [
+        "Ready queue",
+        "Wait queue",
+        "Device queue",
+        "Job queue"
+      ],
+      "answer": 0,
+      "explanation": "The Ready queue holds all processes currently residing in main memory that are ready and waiting for CPU execution."
+    },
+    {
+      "question": "............... is a process synchronization concept in which operations on shared data are treated as indivisible units.",
+      "options": [
+        "Mutual Exclusion",
+        "Condition Variables",
+        "Atomicity",
+        "Race Condition"
+      ],
+      "answer": 2,
+      "explanation": "Atomicity ensures operations on shared data execute as indivisible units—either completing fully or not at all."
+    },
+    {
+      "question": "A process is ............... if it can affect or be affected by other processes executing in the system.",
+      "options": [
+        "Independent",
+        "Cooperating",
+        "Child",
+        "Terminated"
+      ],
+      "answer": 1,
+      "explanation": "A cooperating process shares data and can affect or be affected by other processes, whereas an independent process cannot."
+    }
+  ]
+}

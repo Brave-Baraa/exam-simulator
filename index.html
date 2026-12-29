@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Exam Simulator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-left">
+            <span class="app-title">Electronic Exam System</span>
+            <span id="active-exam-badge" class="exam-badge hidden"></span>
+        </div>
+        <div class="header-right">
+            <div id="timer-box" class="timer-box hidden">
+                <span class="timer-label">Time Left:</span>
+                <span id="timer-display">02:00:00</span>
+            </div>
+            <button id="fullscreen-btn" class="btn btn-outline" type="button">Fullscreen</button>
+            <button id="exit-exam-btn" class="btn btn-danger hidden" type="button">Exit</button>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <section id="home-view" class="view active">
+            <div class="home-header">
+                <h1>Select Subject & Exam Model</h1>
+                <p>Choose your subject to view available quizzes, midterms, mixed question bank, and AI deep thinking models.</p>
+            </div>
+
+            <div class="subjects-bar">
+                <div id="subjects-tabs" class="subjects-tabs"></div>
+            </div>
+
+            <div id="models-grid" class="models-grid"></div>
+
+            <div class="custom-upload-panel">
+                <div class="upload-info">
+                    <h2>Custom Exam (.json)</h2>
+                    <p>Upload your own JSON exam file or copy the AI prompt to convert any exam file into the required format.</p>
+                </div>
+                <div class="upload-actions">
+                    <input type="file" id="json-file-input" accept=".json" hidden>
+                    <button id="upload-json-btn" class="btn btn-primary" type="button">Upload Exam (.json)</button>
+                    <button id="copy-prompt-btn" class="btn btn-secondary" type="button">Copy AI Prompt</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="exam-view" class="view hidden">
+            <div class="exam-layout">
+                <div class="question-panel">
+                    <div class="question-top-bar">
+                        <span id="question-counter" class="question-counter">Question 1 of 30</span>
+                        <span id="question-status-badge" class="status-badge status-empty">Not Answered</span>
+                    </div>
+
+                    <div class="question-body">
+                        <h2 id="question-text" class="question-text"></h2>
+                        <div id="options-container" class="options-container"></div>
+                    </div>
+
+                    <div class="question-footer">
+                        <div class="nav-group">
+                            <button id="prev-btn" class="btn btn-secondary" type="button">Previous</button>
+                            <button id="next-btn" class="btn btn-secondary" type="button">Next</button>
+                        </div>
+                        <button id="save-next-btn" class="btn btn-success" type="button">Save & Next</button>
+                    </div>
+                </div>
+
+                <aside class="map-panel">
+                    <div class="map-header">
+                        <h3>Question Map</h3>
+                    </div>
+
+                    <div class="map-legend">
+                        <div class="legend-item">
+                            <span class="dot dot-saved"></span>
+                            <span>Saved (<span id="count-saved">0</span>)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="dot dot-unsaved"></span>
+                            <span>Unsaved (<span id="count-unsaved">0</span>)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="dot dot-empty"></span>
+                            <span>Unanswered (<span id="count-empty">0</span>)</span>
+                        </div>
+                    </div>
+
+                    <div id="question-map-grid" class="question-map-grid"></div>
+
+                    <div class="map-footer">
+                        <button id="submit-exam-btn" class="btn btn-primary btn-block" type="button">Submit Exam</button>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="results-view" class="view hidden">
+            <div class="results-header">
+                <h1 id="results-title">Exam Results</h1>
+                <div class="results-summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Score</span>
+                        <span id="res-score" class="summary-value">0 / 0</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Percentage</span>
+                        <span id="res-percent" class="summary-value">0%</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Correct</span>
+                        <span id="res-correct" class="summary-value text-success">0</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Wrong / Unsaved</span>
+                        <span id="res-wrong" class="summary-value text-danger">0</span>
+                    </div>
+                </div>
+
+                <div class="results-actions">
+                    <button id="retake-exam-btn" class="btn btn-primary" type="button">Retake Exam</button>
+                    <button id="back-home-btn" class="btn btn-secondary" type="button">Back to Subjects</button>
+                </div>
+            </div>
+
+            <div id="review-container" class="review-container"></div>
+        </section>
+    </main>
+
+    <div id="submit-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Confirm Exam Submission</h3>
+            <p id="submit-modal-message"></p>
+            <div class="modal-actions">
+                <button id="cancel-submit-btn" class="btn btn-secondary" type="button">Review Answers</button>
+                <button id="confirm-submit-btn" class="btn btn-primary" type="button">Submit Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
