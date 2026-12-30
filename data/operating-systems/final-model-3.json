@@ -1,0 +1,446 @@
+{
+  "title": "Final Practice - Model 3 (Hard & Very Hard)",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "In the Computer System Structure, compilers, web browsers, and word processors are examples of which component?",
+      "options": [
+        "Computer hardware",
+        "Operating system kernel",
+        "Application programs",
+        "Device controllers"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] Application programs are software designed to perform specific tasks for end users, such as word processors, compilers, web browsers, and video games."
+    },
+    {
+      "question": "Most modern operating systems are primarily written in which programming languages?",
+      "options": [
+        "HTML and CSS",
+        "C and C++",
+        "Algol and PL/1",
+        "Assembly only"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Modern operating systems are primarily written in C and C++, while Python and Perl are commonly used for system utilities and administration tools."
+    },
+    {
+      "question": "MINIX 3 and QNX are examples of which type of operating system structure?",
+      "options": [
+        "Simple Structure",
+        "Layered Structure",
+        "Microkernel Structure",
+        "Hybrid Structure"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] MINIX 3 and QNX use the Microkernel structure, keeping only essential services in kernel mode."
+    },
+    {
+      "question": "In which type of real-time system is secondary storage limited or missing with data stored in ROM, and missing a deadline is unacceptable?",
+      "options": [
+        "Soft real-time systems",
+        "Hard real-time systems",
+        "Time-sharing systems",
+        "Distributed systems"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] Hard real-time systems guarantee that critical tasks complete on time, often have limited or no secondary storage (storing data in ROM), and treat missed deadlines as unacceptable."
+    },
+    {
+      "question": "Which type of operating system is optimized for touch interfaces, wireless communication, and battery life, such as Android and iOS?",
+      "options": [
+        "Batch OS",
+        "Network OS",
+        "Mobile OS",
+        "Distributed OS"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Mobile operating systems (like Android and iOS) are designed for smartphones and tablets, focusing on touch interfaces, wireless connectivity, and power efficiency."
+    },
+    {
+      "question": "Which section of a process in memory contains temporary data such as function parameters, return addresses, and local variables?",
+      "options": [
+        "Text Section",
+        "Data Section",
+        "Heap Section",
+        "Stack Section"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 4] The Stack section holds temporary data including function parameters, return addresses, and local variables."
+    },
+    {
+      "question": "Inside a Process Control Block (PCB), which component stores the address of the next instruction to be executed for that process?",
+      "options": [
+        "Process State",
+        "Program Counter",
+        "Limit Register",
+        "Accounting Information"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] The Program Counter indicates the address of the next instruction to be executed for the process."
+    },
+    {
+      "question": "Which process state indicates that a process is waiting for some event to occur, such as an I/O completion?",
+      "options": [
+        "New",
+        "Ready",
+        "Running",
+        "Waiting"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 4] A process enters the Waiting state when it must wait for an event such as I/O completion."
+    },
+    {
+      "question": "............... is a segment of a program where a process accesses or modifies shared data or resources.",
+      "options": [
+        "Critical section",
+        "Text section",
+        "Safe sequence",
+        "Device queue"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 5] A critical section is the code segment where a process accesses or modifies shared variables, files, or other common resources."
+    },
+    {
+      "question": "............... is a process synchronization concept in which operations on shared data are treated as indivisible units that complete fully or not at all.",
+      "options": [
+        "Mutual Exclusion",
+        "Condition Variables",
+        "Atomicity",
+        "Cascading Termination"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] Atomicity treats operations on shared data as indivisible units, ensuring indivisible read-write operations."
+    },
+    {
+      "question": "Which standard API defined by IEEE 1003.1c is used for creating and managing threads in Unix-like operating systems such as Linux and macOS?",
+      "options": [
+        "Windows Threads",
+        "POSIX Pthreads",
+        "Solaris Green Threads",
+        "Traffic Controller"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] POSIX Pthreads (IEEE 1003.1c) is the standard API for creating and managing threads in Unix-like operating systems."
+    },
+    {
+      "question": "............... is the total time from the submission of a process until its completion.",
+      "options": [
+        "Waiting Time",
+        "Response Time",
+        "Burst Time",
+        "Turnaround Time"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 6] Turnaround Time measures the total elapsed time from process submission to process completion."
+    },
+    {
+      "question": "In CPU scheduling, ............... is the total CPU time required by a process to complete its execution.",
+      "options": [
+        "Arrival Time",
+        "Burst Time",
+        "Response Time",
+        "Time Quantum"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Burst Time is the total CPU time a process needs to finish execution, whereas Arrival Time is when it enters the ready queue."
+    },
+    {
+      "question": "............... occurs when the memory allocated to a process is slightly larger than the memory requested.",
+      "options": [
+        "Internal Fragmentation",
+        "External Fragmentation",
+        "Compaction",
+        "Swapping"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 9] Internal fragmentation happens when an allocated memory block is slightly larger than the requested size, leaving unused space inside the allocation."
+    },
+    {
+      "question": "............... is a deadlock condition in which a process is holding at least one resource while waiting to acquire additional resources held by other processes.",
+      "options": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "No preemption",
+        "Circular wait"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 10] Hold and wait occurs when a process holds at least one resource while waiting for additional resources currently held by other processes."
+    },
+    {
+      "question": "In a magnetic disk (HDD), ............... is the time required for the disk to move the read/write heads to the cylinder containing the desired sector.",
+      "options": [
+        "Rotational latency",
+        "Seek time",
+        "Transfer rate",
+        "Disk bandwidth"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 11] Seek time is the time to move the disk heads to the target cylinder; rotational latency is the time waiting for the desired sector to rotate under the head."
+    },
+    {
+      "question": "[Problem] Five processes are scheduled using Non-Preemptive SJF: P1 (AT=0, BT=5), P2 (AT=1, BT=3), P3 (AT=2, BT=8), P4 (AT=4, BT=4), P5 (AT=6, BT=2). What is the Average Waiting Time?",
+      "options": [
+        "4.6 ms",
+        "4.8 ms",
+        "7.2 ms",
+        "9.2 ms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Non-Preemptive SJF Gantt: P1(0-5), P2(5-8), P5(8-10), P4(10-14), P3(14-22). WT: P1=0, P2=4, P5=2, P4=6, P3=12. Avg WT = (0+4+2+6+12)/5 = 4.8 ms."
+    },
+    {
+      "question": "[Problem] Five processes are scheduled using Non-Preemptive Priority Scheduling (smaller number = higher priority): P1 (AT=0, BT=5, Pr=4), P2 (AT=1, BT=3, Pr=3), P3 (AT=2, BT=8, Pr=1), P4 (AT=4, BT=4, Pr=5), P5 (AT=6, BT=2, Pr=2). What is the Average Waiting Time?",
+      "options": [
+        "7.6 ms",
+        "8.2 ms",
+        "12.0 ms",
+        "12.6 ms"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 8] Non-Preemptive Priority Gantt: P1(0-5), P3(5-13), P5(13-15), P2(15-18), P4(18-22). WT: P1=0, P3=3, P5=7, P2=14, P4=14. Avg WT = (0+3+7+14+14)/5 = 7.6 ms."
+    },
+    {
+      "question": "[Problem] Five processes are scheduled using Round Robin with Time Quantum = 2 ms: P1 (AT=0, BT=5), P2 (AT=1, BT=3), P3 (AT=2, BT=1), P4 (AT=3, BT=2), P5 (AT=4, BT=3). What are the Average Waiting Time and Average Turnaround Time?",
+      "options": [
+        "5.8 ms and 8.6 ms",
+        "4.8 ms and 9.2 ms",
+        "6.5 ms and 13.0 ms",
+        "7.2 ms and 11.6 ms"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 8] RR Gantt: P1(0-2), P2(2-4), P3(4-5), P1(5-7), P4(7-9), P5(9-11), P2(11-12), P1(12-13), P5(13-14). TAT: P1=13, P2=11, P3=3, P4=6, P5=10 (Avg = 8.6 ms). WT: P1=8, P2=8, P3=2, P4=4, P5=7 (Avg = 5.8 ms)."
+    },
+    {
+      "question": "[Problem] Main memory has free holes in order: 100 KB, 500 KB, 200 KB, 300 KB, 600 KB, and 350 KB. Processes P1 (212 KB), P2 (417 KB), and P3 (112 KB) arrive in order. Under Worst-Fit, which hole is allocated to P3 and what is the leftover size?",
+      "options": [
+        "350 KB hole; leftover 238 KB",
+        "300 KB hole; leftover 188 KB",
+        "Remaining 388 KB part of the 600 KB hole; leftover 276 KB",
+        "200 KB hole; leftover 88 KB"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 9] Under Worst-Fit: P1 (212 KB) takes the 600 KB hole leaving 388 KB; P2 (417 KB) takes the 500 KB hole leaving 83 KB; P3 (112 KB) takes the largest remaining hole (388 KB), leaving 388 - 112 = 276 KB."
+    },
+    {
+      "question": "During computer startup, which set of tasks is performed specifically by the OS Kernel AFTER the bootstrap loader loads it into RAM (and NOT by ROM/BIOS firmware)?",
+      "options": [
+        "Running Power-On Self-Test (POST) and locating a bootable storage device",
+        "Loading the bootstrap loader from ROM into main memory",
+        "Initializing memory management, starting system processes and services, and preparing for user interaction",
+        "Checking keyboard and storage hardware before locating the hard disk"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] Firmware in ROM (BIOS) runs POST, finds a bootable device, and loads the bootloader. After the bootloader loads the kernel into RAM, the kernel initializes memory management, starts system processes/services, and prepares the system for user login."
+    },
+    {
+      "question": "In the Solaris Modular Approach, which pairing of a loadable kernel module and its function is INCORRECT?",
+      "options": [
+        "Streams modules — process input/output (I/O) data for communication",
+        "Loadable system calls — add or extend operating system services",
+        "Executable Format Modules — control physical hardware devices directly",
+        "Miscellaneous Modules — provide other kernel functions"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Controlling hardware devices is the job of device and bus drivers, whereas Executable Format Modules are responsible for loading and running executable programs."
+    },
+    {
+      "question": "According to the course material, why is Windows classified as a Hybrid Structure?",
+      "options": [
+        "It is strictly a pure microkernel that removes all device drivers into ROM BIOS",
+        "It is largely monolithic, yet retains microkernel-like separate subsystems running as user-mode processes and supports dynamically loadable kernel modules",
+        "It uses only a strict layered ring model from Layer 0 to Layer N with no cross-layer calls",
+        "It combines punch-card batch processing with hard real-time ROM execution"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] Windows is largely monolithic, retains microkernel behavior via separate user-mode subsystem processes, and supports dynamically loadable kernel modules."
+    },
+    {
+      "question": "In the standard 5-state Process State Transition Diagram (New, Ready, Running, Waiting, Terminated), which direct transition is NOT possible?",
+      "options": [
+        "Running to Ready (via interrupt)",
+        "Running to Waiting (via I/O or event wait)",
+        "Waiting to Running (directly upon I/O completion)",
+        "Waiting to Ready (via I/O or event completion)"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 4] A process in the Waiting state cannot jump directly to Running; upon I/O or event completion, it must transition to Ready first and wait for scheduler dispatch."
+    },
+    {
+      "question": "In UNIX process creation using fork(), exec(), and wait(), which statement describes the exact behavior of the parent and child paths?",
+      "options": [
+        "fork() returns pid = 0 to the parent, which calls exec(), while the child gets pid > 0 and calls wait()",
+        "fork() returns pid > 0 to the parent (which can call wait() until the child terminates) and returns pid = 0 to the child (which can call exec() to load a new program and later exit())",
+        "exec() creates a duplicate child process first, and then fork() deletes the parent's memory space",
+        "Both parent and child always receive pid = 0 from fork() so they share the same PID"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] In UNIX, fork() returns pid > 0 to the parent and pid = 0 to the child. The parent may call wait() to wait for termination, while the child calls exec() to replace its address space with a new program and finishes via exit()."
+    },
+    {
+      "question": "Which statement is TRUE regarding Thread Libraries, POSIX Pthreads, and Windows Threads?",
+      "options": [
+        "POSIX Pthreads can ONLY be implemented as user-level threads and never at the kernel level",
+        "POSIX Pthreads may be provided as either user-level or kernel-level, while Windows Threads implement kernel-level One-to-One mapping with a primary thread in every process",
+        "Windows Threads implement Many-to-One mapping entirely in user space",
+        "Thread libraries do not provide an API for creating or managing threads"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] POSIX Pthreads may be implemented either as user-level or kernel-level, whereas Windows Threads use One-to-One kernel-level mapping with at least one primary thread per process."
+    },
+    {
+      "question": "[Problem] Four processes are scheduled using Preemptive SJF (Shortest-Remaining-Time-First): P1 (AT=0, BT=8), P2 (AT=1, BT=4), P3 (AT=2, BT=9), P4 (AT=3, BT=5). What are the Average Turnaround Time and Average Waiting Time?",
+      "options": [
+        "13 ms and 6.5 ms",
+        "10.5 ms and 5.0 ms",
+        "12.75 ms and 7.0 ms",
+        "9.0 ms and 4.6 ms"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 7] SRTF Gantt: P1(0-1), P2(1-5), P4(5-10), P1(10-17), P3(17-26). TAT: P1=17, P2=4, P3=24, P4=7 -> Avg TAT = 52/4 = 13 ms. WT: P1=9, P2=0, P3=15, P4=2 -> Avg WT = 26/4 = 6.5 ms."
+    },
+    {
+      "question": "[Problem] Four processes are scheduled using Round Robin with Time Quantum = 2 ms: P1 (AT=2, BT=4), P2 (AT=4, BT=6), P3 (AT=5, BT=3), P4 (AT=16, BT=4). What are the Average Waiting Time and CPU Utilization?",
+      "options": [
+        "2.25 ms and 80%",
+        "3.0 ms and 85%",
+        "7.25 ms and 85%",
+        "3.0 ms and 100%"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] Gantt: Idle(0-2), P1(2-4), P2(4-6), P1(6-8), P3(8-10), P2(10-12), P3(12-13), P2(13-15), Idle(15-16), P4(16-18), P4(18-20). WT: P1=2, P2=5, P3=5, P4=0 -> Avg WT = 12/4 = 3 ms. CPU Busy = 17 ms out of 20 ms -> CPU Utilization = 85%."
+    },
+    {
+      "question": "Suppose a memory hole is 18,464 bytes and a process requests 18,462 bytes, leaving a tiny 2-byte unusable remainder if allocated exactly. What is the general approach to handling this Internal Fragmentation issue?",
+      "options": [
+        "Apply Compaction every time a process requests memory",
+        "Break physical memory into fixed-sized blocks and allocate memory in units based on block size",
+        "Use Worst-Fit allocation to eliminate all leftover memory",
+        "Store the remaining 2 bytes in the limit register"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Compaction addresses External Fragmentation. The general approach for avoiding tiny unusable holes (Internal Fragmentation overhead) is breaking physical memory into fixed-sized blocks and allocating memory in units based on block size."
+    },
+    {
+      "question": "Which statement accurately compares Solid-State Drives (SSDs) with Hard Disk Drives (HDDs) and correctly identifies a Disk Scheduling algorithm?",
+      "options": [
+        "SSDs use flash memory with no moving mechanical parts, have no seek time or rotational latency, are more expensive per MB with less capacity, and SCAN is also known as the Elevator Algorithm",
+        "SSDs have lower shock resistance than HDDs and higher rotational latency, and SSTF is known as the Elevator Algorithm",
+        "SSDs are cheaper per MB with larger capacity than HDDs, and C-SCAN eliminates the need for semiconductor memory",
+        "HDDs have no seek time because all platters rotate around a stationary disk arm"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 11] SSDs use semiconductor flash memory with no moving parts (no seek time or rotational latency), are more shock-resistant, more expensive per MB, and offer less capacity than HDDs. SCAN is called the Elevator Algorithm."
+    },
+    {
+      "question": "Which of the following statements about Operating System Implementation Methodologies is FALSE?",
+      "options": [
+        "System programming languages such as Algol and PL/1 provide high performance, efficient memory management, and direct hardware access while being easier to develop than assembly",
+        "Mixed-language implementation typically uses Assembly for lowest-level hardware control, C for the kernel, and C, C++, Python, Perl, or Shell Scripts for system utilities",
+        "Emulation allows an OS to run on non-native hardware with higher performance than running directly on native hardware",
+        "Modern languages like C and C++ make operating systems easier to develop, debug, and port across different hardware"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] Emulation results in LOWER performance compared to running directly on native hardware; it is primarily useful for testing and development."
+    },
+    {
+      "question": "According to the detailed comparison of the three Process Schedulers, which statement is COMPLETELY TRUE?",
+      "options": [
+        "The Long-Term Scheduler is almost absent or minimal in time-sharing systems; the Short-Term Scheduler is also minimal in time-sharing systems and provides lesser control over the degree of multiprogramming; and the Medium-Term Scheduler can re-introduce a process into memory so execution can continue",
+        "The Long-Term Scheduler is a core part of time-sharing systems and reduces the degree of multiprogramming",
+        "The Short-Term Scheduler is slower than the Medium-Term Scheduler and controls the degree of multiprogramming directly",
+        "The Medium-Term Scheduler is the fastest scheduler and selects jobs directly from the job pool on secondary storage"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 4] Per the scheduler comparison table: Long-Term (job scheduler) controls multiprogramming and is almost absent/minimal in time-sharing; Short-Term (CPU scheduler) is fastest, has lesser control over multiprogramming, and is minimal in time-sharing; Medium-Term (swapping scheduler) has intermediate speed, reduces multiprogramming, is part of time-sharing, and can re-introduce swapped processes into memory."
+    },
+    {
+      "question": "Two processes P1 and P2 access shared variable x = 5 concurrently without synchronization: P1 adds 3 to x, and P2 multiplies x by 2. What are the two final values of x if P1 completes before P2 versus if P2 completes before P1, and which synchronization concept specifically ensures indivisible read-write operations?",
+      "options": [
+        "16 or 13 ; Atomicity",
+        "16 or 13 ; Condition Variables",
+        "15 or 10 ; Mutual Exclusion",
+        "8 or 10 ; Interprocess Communication"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 5] If P1 runs first: (5 + 3) * 2 = 16. If P2 runs first: (5 * 2) + 3 = 13. Atomicity treats shared-data operations as indivisible units, specifically ensuring indivisible read-write."
+    },
+    {
+      "question": "Which of the following statements about Multithreading and Thread Mapping Models is FALSE?",
+      "options": [
+        "Threads share process resources (code, data, open files), making sharing easier than shared memory or message passing, though synchronization is still required",
+        "In the Many-to-Many model, if one thread blocks, other threads can continue, making it highly concurrent and the most efficient model",
+        "Solaris Green Threads are an example of the Many-to-Many model, enabling high parallel utilization across multicore processors",
+        "The Two-Level model is similar to Many-to-Many except it also allows binding a user thread directly to a kernel thread"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Solaris Green Threads are an example of the Many-to-One model, which has poor multiprocessing utilization and cannot run multiple threads in parallel on multicore CPUs."
+    },
+    {
+      "question": "Which statement accurately captures BOTH the full definition of Turnaround Time and the exact optimization criteria of the best CPU Scheduling Algorithm?",
+      "options": [
+        "Turnaround time includes only CPU execution and ready-queue wait; best algorithm maximizes turnaround time and throughput while minimizing CPU utilization",
+        "Turnaround time is the sum of periods spent waiting to get into memory, waiting in the ready queue, executing on the CPU, and doing I/O; best algorithm achieves Max CPU utilization, Max throughput, Min turnaround time, Min waiting time, and Min response time",
+        "Turnaround time is the time from submission until the first response; best algorithm minimizes throughput and waiting time while maximizing response time",
+        "Turnaround time equals Burst Time minus Arrival Time; best algorithm achieves Max CPU utilization and Min throughput"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Turnaround time is the sum of waiting to get into memory + waiting in the ready queue + executing on the CPU + doing I/O. The best algorithm maximizes CPU utilization & throughput and minimizes turnaround time, waiting time, and response time."
+    },
+    {
+      "question": "[Problem] Consider the exact same four processes: P1 (AT=2, BT=4, Pr=2), P2 (AT=4, BT=6, Pr=1), P3 (AT=5, BT=3, Pr=3), P4 (AT=16, BT=4, Pr=4). Ranking Non-Preemptive SJF, Non-Preemptive Priority (smaller = higher), and Round Robin (TQ = 2 ms) from LOWEST to HIGHEST Average Waiting Time gives:",
+      "options": [
+        "Priority (1.5 ms) < SJF (2.25 ms) < Round Robin (3.0 ms), with different CPU Utilization in each",
+        "SJF (1.5 ms) < Priority (2.25 ms) < Round Robin (3.0 ms), while CPU Utilization stays 85% across all three",
+        "Round Robin (1.5 ms) < SJF (2.25 ms) < Priority (3.0 ms), while CPU Utilization stays 80% across all three",
+        "SJF (2.25 ms) < Priority (3.0 ms) < Round Robin (1.5 ms), while CPU Utilization stays 85% across all three"
+      ],
+      "answer": 1,
+      "explanation": "[Lectures 7 & 8] On this exact workload: SJF gives AWT = 1.5 ms, Priority gives AWT = 2.25 ms, and RR (TQ=2) gives AWT = 3.0 ms. In all three, total busy time is 17 ms and total elapsed time is 20 ms (Idle 0-2 and 15-16), so CPU Utilization is 85% in all three."
+    },
+    {
+      "question": "[Problem] Consider five processes: P1 (AT=0, BT=5), P2 (AT=1, BT=3), P3 (AT=2, BT=8), P4 (AT=4, BT=4), P5 (AT=6, BT=2). When switching from Non-Preemptive SJF to Preemptive SJF (SRTF), what happens to P1's Waiting Time and to the overall Average Waiting Time?",
+      "options": [
+        "P1's waiting time stays 0 ms, and the Average Waiting Time stays 4.8 ms",
+        "P1's waiting time decreases from 3 ms to 0 ms, and the Average Waiting Time increases from 4.6 ms to 4.8 ms",
+        "P1's waiting time increases from 0 ms to 3 ms, while the overall Average Waiting Time decreases from 4.8 ms to 4.6 ms",
+        "Both P1's waiting time and the overall Average Waiting Time increase"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 7] Under Non-Preemptive SJF, P1 finishes uninterrupted (WT = 0 ms, Avg WT = 4.8 ms). Under SRTF, P2 preempts P1 at t = 1 for 3 ms, raising P1's WT to 3 ms while lowering P2's WT from 4 ms to 0 ms, dropping overall Avg WT to 4.6 ms."
+    },
+    {
+      "question": "A process in main memory is assigned Base (Relocation) Register = 14000 and Limit Register = 1200. If the CPU generates Logical Address A = 346 and Logical Address B = 1500, how does the MMU handle them?",
+      "options": [
+        "Address A translates to physical address 14346 (valid), while Address B exceeds the limit register (1200) and is invalid/out of allowed range",
+        "Address A translates to 14346 and Address B translates to 15500, since both are valid",
+        "Address A translates to 13654 and Address B translates to 12500",
+        "Both Address A and Address B are invalid because logical addresses must be greater than the base register"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 9] Valid logical addresses must fall within the limit register range (< 1200), and the MMU adds the relocation (base) register to valid logical addresses: 14000 + 346 = 14346. Address 1500 exceeds the limit of 1200."
+    },
+    {
+      "question": "In a Resource-Allocation Graph: R1 has 1 instance (assigned to P2), R2 has 2 instances (one assigned to P1 and one to P2), and R3 has 1 instance (assigned to P3). The request edges are P1 -> R1, P2 -> R3, and P3 -> R2. What is the state of the system?",
+      "options": [
+        "No deadlock, because R2 has multiple instances and multi-instance resources can never be involved in a deadlock",
+        "No deadlock, because P3 can release R3 immediately so P2 can finish",
+        "Deadlock, because both instances of R2 are already held by P1 and P2, trapping P1, P2, and P3 in circular waits where none can proceed",
+        "No deadlock, because there is no cycle in the graph"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] Although R2 has 2 instances, both are occupied (by P1 and P2). P3 waits for R2, P2 waits for R3 (held by P3), and P1 waits for R1 (held by P2). None of the three processes can finish, resulting in a deadlock."
+    },
+    {
+      "question": "In modern magnetic disk drives (HDD), what is the smallest unit of transfer, and in what exact order is the one-dimensional array of logical blocks mapped onto physical sectors?",
+      "options": [
+        "A cylinder is the smallest unit of transfer; mapping starts from the innermost cylinder and moves outward across tracks",
+        "A logical block is the smallest unit of transfer; mapping starts at Sector 0 (first sector of the first track on the outermost cylinder), proceeds through that track, then through the remaining tracks in that cylinder, and finally through the remaining cylinders from outermost to innermost",
+        "A logical block is the smallest unit of transfer; mapping starts at Sector 0 on the outermost cylinder, finishes every cylinder on the top platter surface first, and then moves to the next platter surface",
+        "A platter is the smallest unit of transfer; mapping assigns sectors dynamically according to the shortest seek time"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 11] The logical block is the smallest unit of transfer. Sector 0 is the first sector of the first track on the outermost cylinder; mapping proceeds sequentially through that track, then the rest of the tracks in that cylinder, and then through the remaining cylinders from outermost to innermost."
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "title": "Final Practice - Model 1 (Medium)",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "............... is a program that manages a computer's hardware and software resources and acts as an intermediary between the user and the computer hardware.",
+      "options": [
+        "Device drivers",
+        "Application Program",
+        "Operating System",
+        "Compiler"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] An Operating System manages hardware and software resources and acts as an intermediary between the user and computer hardware."
+    },
+    {
+      "question": "............... is the core part of an operating system that remains in memory continuously to perform essential tasks.",
+      "options": [
+        "Kernel",
+        "System utilities",
+        "Application program",
+        "Bootstrap loader"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] The kernel is the core component of an OS that stays in RAM while the system is running."
+    },
+    {
+      "question": "Which component loads the operating system kernel from the hard disk into RAM during startup?",
+      "options": [
+        "Compiler",
+        "Bootstrap loader",
+        "Device driver",
+        "Traffic controller"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] The bootstrap loader (bootloader) loads the OS kernel from secondary storage into main memory."
+    },
+    {
+      "question": "MS-DOS is an example of which type of operating system structure?",
+      "options": [
+        "Simple Structure",
+        "Layered Structure",
+        "Microkernel Structure",
+        "Modular Structure"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] MS-DOS uses a Simple Structure with little or no modular separation."
+    },
+    {
+      "question": "Solaris and Linux are examples of which type of operating system structure?",
+      "options": [
+        "Simple Structure",
+        "Layered Structure",
+        "Modular Structure",
+        "Hybrid Structure"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Both Solaris and Linux use the Modular Structure with loadable kernel modules."
+    },
+    {
+      "question": "Which type of operating system keeps multiple programs in main memory and switches the CPU to another program when the current program waits for I/O?",
+      "options": [
+        "Batch OS",
+        "Multiprogramming OS",
+        "Distributed OS",
+        "Network OS"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] A Multiprogramming OS keeps multiple programs in main memory and switches the CPU whenever one waits for I/O."
+    },
+    {
+      "question": "............... contains the executable instructions of a process in memory.",
+      "options": [
+        "Data Section",
+        "Stack Section",
+        "Heap Section",
+        "Text Section"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 4] The Text Section (code segment) contains the executable instructions of a process."
+    },
+    {
+      "question": "Which process state indicates that a process is waiting to be assigned to a processor?",
+      "options": [
+        "New",
+        "Ready",
+        "Running",
+        "Waiting"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] A process in the Ready state is in main memory waiting to be assigned to the CPU."
+    },
+    {
+      "question": "............... selects processes from the job pool and loads them into memory for execution.",
+      "options": [
+        "Long-Term Scheduler",
+        "Short-Term Scheduler",
+        "Medium-Term Scheduler",
+        "Traffic Controller"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 4] The Long-Term Scheduler (job scheduler) selects processes from the pool and loads them into memory."
+    },
+    {
+      "question": "............... is the mechanism of saving and restoring the state of a process in its Process Control Block (PCB) so execution can resume later.",
+      "options": [
+        "Interprocess Communication",
+        "Context Switch",
+        "Process Synchronization",
+        "Compaction"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] A context switch saves the state of the current process into its PCB and reloads the state of another process from its PCB."
+    },
+    {
+      "question": "A ............... is the basic unit of execution within a process that shares code, data, and open files with other units in the same process.",
+      "options": [
+        "Kernel",
+        "Thread",
+        "Frame",
+        "Cylinder"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] A thread is a unit of execution inside a process that shares code, data, and open files with peer threads."
+    },
+    {
+      "question": "............... is the total time a process spends waiting in the ready queue.",
+      "options": [
+        "Turnaround Time",
+        "Burst Time",
+        "Waiting Time",
+        "Response Time"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Waiting Time is defined as the total time a process spends waiting in the ready queue."
+    },
+    {
+      "question": "............... stores the starting physical memory address allocated to a process.",
+      "options": [
+        "Limit register",
+        "Base register",
+        "Program counter",
+        "Paging table"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] The base register stores the smallest valid physical memory address (starting address) of a process."
+    },
+    {
+      "question": "............... is a hardware component that translates logical addresses generated by the CPU into physical addresses in main memory.",
+      "options": [
+        "Paging Table",
+        "Memory Management Unit (MMU)",
+        "I/O Controller",
+        "Dispatcher"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] The Memory Management Unit (MMU) is the hardware component that maps logical addresses to physical addresses."
+    },
+    {
+      "question": "............... is a directed edge from a resource to a process in a Resource-Allocation Graph.",
+      "options": [
+        "Request Edge",
+        "Assignment Edge",
+        "Circular Edge",
+        "Wait Edge"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 10] An Assignment Edge goes from a resource to a process, showing that the resource instance is allocated to that process."
+    },
+    {
+      "question": "............... is a deadlock condition in which a resource can be used by only one process at a time.",
+      "options": [
+        "Hold and wait",
+        "No preemption",
+        "Mutual exclusion",
+        "Circular wait"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] Mutual exclusion means a resource is non-sharable and can be used by only one process at a time."
+    },
+    {
+      "question": "[Problem] Four processes arrive at t = 0 with Burst Times: P1 = 6 ms, P2 = 4 ms, P3 = 8 ms, P4 = 5 ms. Using FCFS scheduling, what is the Average Waiting Time?",
+      "options": [
+        "7 ms",
+        "8.5 ms",
+        "12.75 ms",
+        "14.25 ms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] FCFS Gantt: P1(0-6), P2(6-10), P3(10-18), P4(18-23). WT: P1=0, P2=6, P3=10, P4=18. Avg WT = (0+6+10+18)/4 = 8.5 ms."
+    },
+    {
+      "question": "[Problem] Four processes arrive at t = 0 with Burst Times: P1 = 6 ms, P2 = 4 ms, P3 = 8 ms, P4 = 5 ms. Using Non-Preemptive SJF scheduling, what is the Average Turnaround Time?",
+      "options": [
+        "7 ms",
+        "8.5 ms",
+        "12.75 ms",
+        "14.25 ms"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 7] SJF order: P2(0-4), P4(4-9), P1(9-15), P3(15-23). TAT: P2=4, P4=9, P1=15, P3=23. Avg TAT = (4+9+15+23)/4 = 12.75 ms."
+    },
+    {
+      "question": "[Problem] If the relocation register (base register) in the MMU contains 14000 and the CPU generates a logical address of 346, what is the resulting physical address?",
+      "options": [
+        "346",
+        "13654",
+        "14000",
+        "14346"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 9] Physical Address = Relocation Register + Logical Address = 14000 + 346 = 14346."
+    },
+    {
+      "question": "[Problem] Given free memory holes of sizes 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB in order, a process requesting 212 KB arrives. Under First-Fit, which hole is allocated and what is the leftover hole size?",
+      "options": [
+        "300 KB hole; leftover 88 KB",
+        "500 KB hole; leftover 288 KB",
+        "600 KB hole; leftover 388 KB",
+        "200 KB hole; leftover 12 KB"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] First-Fit allocates the first hole large enough (>= 212 KB), which is 500 KB, leaving 500 - 212 = 288 KB."
+    },
+    {
+      "question": "In Operating System design, which of the following is classified as a System Goal rather than a User Goal?",
+      "options": [
+        "Convenient to use and easy to learn",
+        "Easy to design, implement, and maintain",
+        "Safe and fast for end users",
+        "Providing a graphical icon-based desktop"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] System goals focus on being easy to design, implement, and maintain, as well as flexible, reliable, error-free, and efficient."
+    },
+    {
+      "question": "Which statement correctly compares a Command-Line Interface (CLI) and a Graphical User Interface (GUI)?",
+      "options": [
+        "GUI is generally more secure than CLI and requires only keyboard input.",
+        "CLI is generally more secure than GUI and is fast and efficient for experienced users.",
+        "CLI is easier for beginners to learn because it uses windows and icons.",
+        "GUI cannot support keyboard input."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] CLI uses text commands, is fast for experienced users, and is generally more secure than a GUI, while GUI is more user-friendly."
+    },
+    {
+      "question": "In the Layered Approach to OS structure, what is the main disadvantage and how is it commonly addressed?",
+      "options": [
+        "It is impossible to debug; addressed by removing all layers.",
+        "It may reduce performance due to layer overhead; addressed by designing fewer layers with more functionality.",
+        "It cannot hide data structures; addressed by using punch cards.",
+        "It requires message passing between every hardware register; addressed by emulation."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Layer overhead can reduce performance; the solution is designing fewer layers with more functionality per layer."
+    },
+    {
+      "question": "In a Microkernel structure, how do user-level services communicate with client programs, and what is a key advantage if one service fails?",
+      "options": [
+        "Via direct memory pointers; the entire OS crashes immediately.",
+        "Via message passing; the rest of the operating system remains untouched.",
+        "Via loadable kernel modules; the kernel must be rebuilt.",
+        "Via ROM BIOS interrupts; only the file system stops."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Microkernel user modules communicate via message passing, and because services run in user space, if one fails the rest of the OS remains unaffected."
+    },
+    {
+      "question": "In the Solaris Modular Structure, which module type is responsible for loading and running executable programs?",
+      "options": [
+        "Streams modules",
+        "Executable Format Modules",
+        "Scheduling classes",
+        "Miscellaneous Modules"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] In Solaris, Executable Format Modules handle loading and running executable programs, while Streams modules handle I/O communication data."
+    },
+    {
+      "question": "What is the main difference between a Network Operating System (NOS) and a Distributed Operating System (DOS)?",
+      "options": [
+        "In NOS, each computer runs its own OS and shares network resources via a server; in DOS, networked computers act like a single unified computer.",
+        "In NOS, computers act like a single unified computer; in DOS, a single central server controls everything.",
+        "NOS is used only on smartphones; DOS is used only on single-core PCs.",
+        "There is no difference; both terms refer to batch systems."
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] NOS runs on a server while client machines run their own OS; DOS makes independent networked computers look and act like one unified system."
+    },
+    {
+      "question": "Which of the following statements about a program versus a process is TRUE?",
+      "options": [
+        "A program is a dynamic entity, while a process is a static entity.",
+        "A program is a static entity made of statements, while a process is a dynamic entity (a program in execution).",
+        "All processes share the exact same memory address space so they cannot be isolated.",
+        "A process does not require a unique PID."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] A program is static, whereas a process is a dynamic entity in execution with its own unique PID and isolated address space."
+    },
+    {
+      "question": "Which scheduling queue contains all processes residing in the system when they first enter, and which queue holds processes waiting for a specific I/O device?",
+      "options": [
+        "Ready queue ; Job queue",
+        "Job queue ; Device queue",
+        "Wait queue ; Ready queue",
+        "Device queue ; Job queue"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] The Job queue holds all processes entering the system, while each I/O device has its own Device queue for processes waiting for it."
+    },
+    {
+      "question": "Which of the following is a recognized disadvantage of Context Switching?",
+      "options": [
+        "It prevents multiple processes from sharing a single CPU.",
+        "Context-switch time is pure overhead and depends heavily on hardware support.",
+        "It permanently deletes the PCB of the interrupted process.",
+        "It can only be used in non-preemptive batch systems."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] Context-switch time is pure overhead (the system does no useful work while switching) and is highly dependent on hardware support."
+    },
+    {
+      "question": "Which of the following is NOT listed as a main reason for process cooperation?",
+      "options": [
+        "Information sharing",
+        "Computation speedup on multiple cores",
+        "Modularity",
+        "Eliminating the need for a kernel"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 5] The three main reasons for process cooperation are information sharing, computation speedup (on multicore systems), and modularity."
+    },
+    {
+      "question": "How do User Threads differ from Kernel Threads?",
+      "options": [
+        "User threads are managed by a user-level library and the kernel is unaware of them; kernel threads are created and scheduled directly by the OS kernel.",
+        "User threads are scheduled individually by the kernel; kernel threads are invisible to the OS.",
+        "User threads cannot be created using POSIX Pthreads.",
+        "Kernel threads are only supported in MS-DOS."
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] User threads are managed entirely in user space without kernel awareness, whereas kernel threads are managed and scheduled directly by the OS kernel."
+    },
+    {
+      "question": "Which multithreading mapping model is used by Windows and Linux, and what is its main limitation?",
+      "options": [
+        "Many-to-One ; one blocking thread blocks all threads.",
+        "One-to-One ; the number of threads per process may be restricted due to kernel overhead.",
+        "Many-to-Many ; it provides zero concurrency.",
+        "Two-Level ; it cannot bind a user thread to a kernel thread."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Windows and Linux use the One-to-One model, which offers more concurrency than M:1 but can restrict thread count due to the overhead of creating a kernel thread for each user thread."
+    },
+    {
+      "question": "What is the key difference between Preemptive and Non-Preemptive CPU scheduling?",
+      "options": [
+        "In Non-Preemptive scheduling, a running process keeps the CPU until it terminates or switches to waiting; in Preemptive scheduling, the OS can remove a running process before it finishes.",
+        "In Preemptive scheduling, a process can never be interrupted once it starts.",
+        "FCFS is a preemptive algorithm, while Round Robin is non-preemptive.",
+        "Non-Preemptive scheduling is designed specifically for time-sharing systems."
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] Non-preemptive scheduling lets a process hold the CPU until completion or waiting, while preemptive scheduling allows the OS to interrupt and reassign the CPU."
+    },
+    {
+      "question": "In Priority Scheduling (as taught in the course), if Process A has Priority 1 and Process B has Priority 3, which process has higher priority?",
+      "options": [
+        "Process B (Priority 3)",
+        "Process A (Priority 1)",
+        "Both have equal priority",
+        "Priority numbers are ignored in preemptive mode"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] A smaller priority value indicates higher priority, so Priority 1 is higher than Priority 3."
+    },
+    {
+      "question": "In Round Robin (RR) scheduling, what happens if a running process does not finish within its assigned Time Quantum?",
+      "options": [
+        "It is terminated immediately by the OS.",
+        "It keeps the CPU until it finishes.",
+        "It is preempted and moved to the end of the ready queue.",
+        "It is moved to the device queue."
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 8] In Round Robin, if a process does not complete within its time quantum (time slice), it is preempted and placed at the tail of the ready queue."
+    },
+    {
+      "question": "What is the main drawback of Fixed-Size Partitioning compared to Variable-Size Partitioning?",
+      "options": [
+        "Fixed-size partitions can hold unlimited processes at once.",
+        "If a process is smaller than the fixed partition, unused memory inside the partition is wasted (internal fragmentation).",
+        "Fixed-size partitioning requires searching the entire list for the largest hole.",
+        "Fixed-size partitioning cannot store the operating system in memory."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] In fixed-size partitioning, partition sizes cannot change during execution, so a process smaller than its partition wastes the remaining space inside it."
+    },
+    {
+      "question": "Which statement correctly distinguishes between Best-Fit and Worst-Fit memory allocation?",
+      "options": [
+        "Best-Fit allocates the first available hole; Worst-Fit allocates the smallest hole.",
+        "Best-Fit allocates the smallest sufficient hole (smallest leftover); Worst-Fit allocates the largest hole (largest leftover).",
+        "Neither Best-Fit nor Worst-Fit needs to search the entire list of holes.",
+        "Worst-Fit always produces smaller leftover holes than Best-Fit."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Both Best-Fit and Worst-Fit must search the list; Best-Fit picks the smallest sufficient hole (smallest leftover), while Worst-Fit picks the largest hole (largest leftover)."
+    },
+    {
+      "question": "In a Resource-Allocation Graph (RAG), how are Processes and Resources visually represented?",
+      "options": [
+        "Processes as Rectangles; Resources as Circles.",
+        "Processes as Circles; Resources as Rectangles.",
+        "Both Processes and Resources as Circles.",
+        "Processes as Arrows; Resources as Dots."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 10] In a Resource-Allocation Graph, Process nodes are represented by Circles and Resource nodes are represented by Rectangles (with dots inside for instances)."
+    },
+    {
+      "question": "What is a Safe State in Deadlock Avoidance?",
+      "options": [
+        "A state where no process is currently requesting any resource.",
+        "A state in which there is at least one sequence of process execution where every process can finish without causing a deadlock.",
+        "A state where the OS ignores all deadlocks.",
+        "A state where every resource has only one instance."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 10] A system is in a Safe State if a Safe Sequence exists allowing every process to acquire its needed resources, finish, and release them without deadlock."
+    },
+    {
+      "question": "In a Hard Disk Drive (HDD), what is a Cylinder and what causes a Head Crash?",
+      "options": [
+        "A cylinder is a single sector; a head crash happens when the spindle stops rotating.",
+        "A cylinder is the set of tracks at one disk arm position; a head crash occurs when the read/write head touches the disk surface and damages its magnetic coating.",
+        "A cylinder is an SSD memory chip; a head crash is a software bug in the file system.",
+        "A cylinder is the transfer rate; a head crash is caused by seek time."
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 11] The set of tracks at one arm position forms a cylinder, and a Head Crash occurs when the R/W head touches the platter surface, damaging the magnetic coating and causing bad sectors."
+    }
+  ]
+}

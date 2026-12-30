@@ -1,0 +1,446 @@
+{
+  "title": "Final Practice - Model 2 (Medium & Hard)",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "Which of the following is the best definition of a resource in an operating system?",
+      "options": [
+        "A physical component managed by the operating system",
+        "A logical entity allocated to processes as needed",
+        "Application programs that perform specific tasks",
+        "A and B"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 1] A resource is any physical or logical entity managed by the operating system and allocated to processes as needed."
+    },
+    {
+      "question": "In a Monolithic Structure (such as UNIX), the operating system is divided into which two main parts?",
+      "options": [
+        "Kernel and User-level components (Systems programs)",
+        "Application programs and Firmware",
+        "Hardware drivers and Punch cards",
+        "Base register and Limit register"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] A monolithic operating system is divided into the Kernel (essential core functions kept in RAM) and User-level components/systems programs (loaded only when needed)."
+    },
+    {
+      "question": "During the computer boot process, which component executes the Power-On Self-Test (POST) immediately after the power button is pressed?",
+      "options": [
+        "The OS Kernel",
+        "Firmware stored in ROM (BIOS)",
+        "The Short-Term Scheduler",
+        "The Memory Management Unit"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] When powered on, the CPU executes firmware stored in ROM (BIOS), which performs POST to verify essential hardware components."
+    },
+    {
+      "question": "Which type of operating system structure is used by modern versions of Microsoft Windows and macOS?",
+      "options": [
+        "Simple Structure",
+        "Layered Structure",
+        "Microkernel Structure",
+        "Hybrid Structure"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 3] Both Windows and macOS use a Hybrid Structure combining multiple architectural approaches for performance, security, and flexibility."
+    },
+    {
+      "question": "In a ..............., each user prepares a job using an offline device such as punch cards and submits it to the computer operator.",
+      "options": [
+        "Batch operating system",
+        "Time-Sharing operating system",
+        "Multiprocessing operating system",
+        "Real-Time operating system"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] In a Batch OS, programmers do not interact directly with the computer; jobs are prepared offline and submitted to an operator."
+    },
+    {
+      "question": "The main objective of a Time-Sharing (Multitasking) Operating System is to:",
+      "options": [
+        "Maximize processor utilization only",
+        "Minimize response time",
+        "Eliminate CPU scheduling",
+        "Avoid all user interaction"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] While multiprogrammed batch systems aim to maximize processor use, time-sharing systems aim to minimize response time."
+    },
+    {
+      "question": "Which section of a process in memory stores global variables?",
+      "options": [
+        "Text Section",
+        "Stack Section",
+        "Data Section",
+        "Heap Section"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 4] The Data Section contains global variables, whereas Text stores instructions, Stack stores local variables/return addresses, and Heap handles dynamic allocation."
+    },
+    {
+      "question": "............... section of a process's memory is used for dynamic memory allocation during runtime.",
+      "options": [
+        "Data",
+        "Heap",
+        "Stack",
+        "Text"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] The Heap section is dynamically allocated to a process during its runtime."
+    },
+    {
+      "question": "The ............... contains all processes residing in main memory that are ready and waiting to execute.",
+      "options": [
+        "Ready queue",
+        "Job queue",
+        "Device queue",
+        "Wait queue"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 4] The Ready queue holds all processes currently in main memory waiting to be assigned to the CPU."
+    },
+    {
+      "question": "A process is ............... if it cannot affect or be affected by other processes executing in the system.",
+      "options": [
+        "Independent",
+        "Cooperating",
+        "Cascading",
+        "Preemptive"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 5] An independent process does not share data with other processes and cannot affect or be affected by them."
+    },
+    {
+      "question": "In UNIX, which system call does a process use to ask the operating system to delete it once it finishes executing its final statement?",
+      "options": [
+        "fork()",
+        "exec()",
+        "exit()",
+        "wait()"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] A process terminates after its final statement by invoking the exit() system call, allowing the OS to deallocate its resources."
+    },
+    {
+      "question": "Which CPU scheduling criterion refers to the number of processes completed by the system per unit of time?",
+      "options": [
+        "CPU Utilization",
+        "Throughput",
+        "Turnaround Time",
+        "Response Time"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Throughput is defined as the number of processes completed per unit of time."
+    },
+    {
+      "question": "............... specifies the size or range of memory addresses that a process is allowed to access.",
+      "options": [
+        "Limit register",
+        "Base register",
+        "Relocation register",
+        "Program counter"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 9] The limit register specifies the size or range of legal memory addresses for a process."
+    },
+    {
+      "question": "............... occurs when the total amount of free memory is sufficient to satisfy a request, but the available space is divided into non-contiguous blocks.",
+      "options": [
+        "External fragmentation",
+        "Internal fragmentation",
+        "Paging",
+        "Compaction"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 9] External fragmentation exists when total free memory is enough for a request, but is scattered across small non-contiguous holes."
+    },
+    {
+      "question": "............... is a directed edge from a process to a resource in a Resource-Allocation Graph.",
+      "options": [
+        "Request Edge",
+        "Assignment Edge",
+        "Safe Edge",
+        "Circular Edge"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 10] A Request Edge is directed from a process Pi to a resource type Rj, meaning Pi is requesting an instance of Rj."
+    },
+    {
+      "question": "[Problem] Five processes are scheduled using FCFS: P1 (AT=0, BT=5), P2 (AT=1, BT=3), P3 (AT=2, BT=8), P4 (AT=4, BT=4), P5 (AT=6, BT=2). What is the Average Waiting Time?",
+      "options": [
+        "5.8 ms",
+        "7.2 ms",
+        "9.2 ms",
+        "11.6 ms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] FCFS Gantt: P1(0-5), P2(5-8), P3(8-16), P4(16-20), P5(20-22). WT = Start - AT: P1=0, P2=4, P3=6, P4=12, P5=14. Avg WT = (0+4+6+12+14)/5 = 7.2 ms."
+    },
+    {
+      "question": "[Problem] Four processes arrive at t = 0 and are scheduled using Non-Preemptive Priority Scheduling (smaller number = higher priority): P1 (BT=6, Pr=1), P2 (BT=4, Pr=3), P3 (BT=8, Pr=2), P4 (BT=5, Pr=4). What is the Average Waiting Time?",
+      "options": [
+        "7.0 ms",
+        "8.5 ms",
+        "9.5 ms",
+        "15.25 ms"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 8] Execution order by priority: P1(0-6), P3(6-14), P2(14-18), P4(18-23). WT: P1=0, P3=6, P2=14, P4=18. Avg WT = (0+6+14+18)/4 = 9.5 ms."
+    },
+    {
+      "question": "[Problem] Four processes arrive at t = 0 with Burst Times: P1 = 6 ms, P2 = 4 ms, P3 = 8 ms, P4 = 5 ms. Using Round Robin scheduling with Time Quantum = 3 ms, what is the Average Waiting Time?",
+      "options": [
+        "8.5 ms",
+        "13 ms",
+        "15 ms",
+        "18.75 ms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] RR Gantt: P1(0-3), P2(3-6), P3(6-9), P4(9-12), P1(12-15), P2(15-16), P3(16-19), P4(19-21), P3(21-23). TAT: P1=15, P2=16, P3=23, P4=21. WT = TAT - BT: P1=9, P2=12, P3=15, P4=16. Avg WT = (9+12+15+16)/4 = 13 ms."
+    },
+    {
+      "question": "[Problem] Main memory has free holes in order: 100 KB, 500 KB, 200 KB, 300 KB, 600 KB, and 350 KB. Processes P1 (212 KB), P2 (417 KB), P3 (112 KB), and P4 (426 KB) arrive in order. Under Best-Fit, which hole is allocated to P4 and what is its leftover hole size?",
+      "options": [
+        "500 KB hole; leftover 74 KB",
+        "350 KB hole; not allocated",
+        "600 KB hole; leftover 174 KB",
+        "600 KB hole; leftover 276 KB"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 9] Under Best-Fit: P1->300 KB (88 left), P2->500 KB (83 left), P3->200 KB (88 left), and P4 (426 KB)->600 KB hole leaving 600 - 426 = 174 KB."
+    },
+    {
+      "question": "[Problem] Four processes are scheduled using FCFS: P1 (AT=2, BT=4), P2 (AT=4, BT=3), P3 (AT=5, BT=5), P4 (AT=16, BT=4). What is the CPU Utilization from t = 0 until all processes finish?",
+      "options": [
+        "75%",
+        "85%",
+        "80%",
+        "90%"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 7] Gantt: Idle(0-2), P1(2-6), P2(6-9), P3(9-14), Idle(14-16), P4(16-20). CPU Busy Time = 4+3+5+4 = 16 ms; Total Time = 20 ms. CPU Utilization = (16/20) * 100 = 80%."
+    },
+    {
+      "question": "Which pair accurately describes the two fundamental roles of an Operating System?",
+      "options": [
+        "Compiler and Hardware designer",
+        "Resource allocator and Control program",
+        "Application generator and Network switch",
+        "Device driver and Secondary storage"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] An OS acts as a resource allocator (managing conflicting requests fairly and efficiently) and a control program (preventing errors and improper use of the computer)."
+    },
+    {
+      "question": "Why is the critical code of the operating system kernel loaded into a protected area of memory during startup?",
+      "options": [
+        "To allow user applications to modify kernel code directly",
+        "To increase the size of external fragmentation",
+        "To prevent the kernel from being overwritten by other programs",
+        "To force the CPU to run in batch mode"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] Loading critical kernel code into a protected memory area prevents it from being overwritten by other programs."
+    },
+    {
+      "question": "Which of the following accurately describes using Assembly Language to implement an operating system?",
+      "options": [
+        "Very fast, but hardware-dependent and difficult to write, debug, and maintain",
+        "Portable across different hardware architectures and easy to maintain",
+        "Slower than emulation, but primarily used for system utilities",
+        "Requires no knowledge of the underlying hardware"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] Early operating systems used Assembly Language because it is very fast, but it depends on hardware and is difficult to write, debug, and maintain."
+    },
+    {
+      "question": "Which of the following is considered a problem (disadvantage) of Batch Operating Systems?",
+      "options": [
+        "Lack of interaction between programmers and the job",
+        "The CPU is often idle because mechanical I/O devices are slower than the CPU",
+        "Difficulty in providing desired priorities to jobs",
+        "All of the mentioned"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 3] Batch systems suffer from lack of user interaction, frequent CPU idle time due to slow mechanical I/O, and difficulty assigning desired priorities."
+    },
+    {
+      "question": "Inside a Process Control Block (PCB), which details are stored under Memory Management Information and Accounting Information respectively?",
+      "options": [
+        "List of open files ; Process priority and scheduling queues",
+        "Base and limit registers ; Amount of CPU time used and time limits",
+        "Accumulators and CPU registers ; Next instruction address",
+        "Executable text instructions ; Local variables"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] Memory Management Information stores allocation details like base and limit registers, while Accounting Information includes CPU time used and time limits."
+    },
+    {
+      "question": "When a parent process creates a new child process, what are the two address-space possibilities for the child?",
+      "options": [
+        "The child is a duplicate of the parent process, or a new program is loaded into it",
+        "The child runs only in ROM, or runs only in secondary storage",
+        "The child permanently overwrites the parent's PCB, or shares the parent's PID",
+        "The child executes without a stack, or executes without a text section"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 5] In process creation, the two address-space possibilities are: (1) child is a duplicate of the parent, or (2) child has a new program loaded into it."
+    },
+    {
+      "question": "How are Windows Threads implemented, and what thread must every Windows process contain?",
+      "options": [
+        "Many-to-One user-level mapping; a green thread",
+        "Many-to-Many hybrid mapping; a POSIX thread",
+        "One-to-One kernel-level mapping; at least one thread called the primary thread",
+        "Two-Level mapping; a traffic controller thread"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Windows Threads implement One-to-One kernel-level mapping, and every Windows process contains at least one kernel thread called the primary thread."
+    },
+    {
+      "question": "In Variable-Size Partitioning, what happens to the memory space allocated to a process once that process terminates?",
+      "options": [
+        "It remains permanently locked until the computer restarts",
+        "It becomes a free hole that can be allocated to another process",
+        "It is converted into a fixed-size ROM partition",
+        "It is automatically merged into the kernel's protected memory"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] When a process terminates in variable-size partitioning, its allocated space becomes a free hole available for future processes."
+    },
+    {
+      "question": "Under Deadlock Prevention, how does the operating system eliminate the 'No Preemption' condition?",
+      "options": [
+        "By making every hardware device shareable simultaneously",
+        "By forcing processes to request all resources before execution begins",
+        "By allowing the OS to take resources away from a process if its new request cannot be satisfied",
+        "By assigning a strict numerical order such as R1 < R2 < R3"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] Preventing No Preemption allows the OS to reclaim held resources (e.g., R1) from a process if its request for another resource (R2) cannot be granted."
+    },
+    {
+      "question": "In Device Management, what is the distinction between Device Drivers and the I/O Controller?",
+      "options": [
+        "Device drivers are software providing a consistent interface to hardware; the I/O controller is hardware responsible for keeping track of devices",
+        "Device drivers are hardware circuits; the I/O controller is a user-space application",
+        "Both device drivers and I/O controllers are purely mechanical components inside an HDD",
+        "I/O controllers schedule CPU threads, while device drivers manage virtual memory pages"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 11] The OS coordinates I/O devices through software device drivers, while keeping track of all devices is handled by the hardware I/O controller."
+    },
+    {
+      "question": "An operating system is organized from layer 0 (hardware) to layer N (user interface), where each layer hides its internal data structures and can ONLY call services of the layer directly beneath it. Which structure is this, and why is the Modular Structure considered more flexible than it?",
+      "options": [
+        "Microkernel Structure; because modules only communicate via message passing",
+        "Layered Structure; because in a Modular Structure any module can call any other module directly",
+        "Simple Structure; because modules cannot be added without rebuilding the kernel",
+        "Hybrid Structure; because layers run entirely in user space"
+      ],
+      "answer": 1,
+      "explanation": "[Lectures 2 & 3] In the Layered Approach, each layer only uses services of the layer immediately below it. The Modular Structure is similar to layers but more flexible because any module can call any other module."
+    },
+    {
+      "question": "A student states two claims: (1) 'Avoidance of software duplication is a key advantage of Distributed Operating Systems,' and (2) 'If one site fails, remaining sites can continue operating is a key advantage of Network Operating Systems.' Which evaluation is correct?",
+      "options": [
+        "Both claims are true",
+        "Only claim (1) is true",
+        "Only claim (2) is true",
+        "Both claims are false: avoiding software duplication belongs to Time-Sharing OS, and surviving a single-site failure belongs to Distributed OS"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 3] Avoiding duplication of software is an advantage of Time-Sharing OS. Surviving a single-site failure is an advantage of Distributed OS, whereas Network OS suffers from dependency on a central server."
+    },
+    {
+      "question": "Which statement accurately compares the speed and multiprogramming role of the Long-Term, Short-Term, and Medium-Term schedulers?",
+      "options": [
+        "Long-Term is the fastest and reduces the degree of multiprogramming",
+        "Short-Term is the fastest (CPU scheduler), Medium-Term has intermediate speed and reduces the degree of multiprogramming, and Long-Term controls the degree of multiprogramming",
+        "Medium-Term is the fastest and selects jobs from the job pool to load into memory",
+        "Long-Term is a process swapping scheduler that is a core part of time-sharing systems"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] Short-Term (CPU scheduler) is the fastest; Medium-Term (swapping scheduler) has intermediate speed, reduces the degree of multiprogramming, and is part of time-sharing systems; Long-Term (job scheduler) controls the degree of multiprogramming."
+    },
+    {
+      "question": "Which option correctly matches the properties of Shared Memory, Message Passing, and Condition Variables?",
+      "options": [
+        "Shared Memory is easier to implement; Message Passing is faster; Condition Variables ensure indivisible operations",
+        "Shared Memory is best for small data; Message Passing eliminates critical sections; Condition Variables cause race conditions",
+        "Shared Memory provides faster communication; Message Passing is easier to implement and useful for smaller amounts of data; Condition Variables allow a process to wait for certain conditions",
+        "Shared Memory cannot be used by cooperating processes; Message Passing requires no kernel involvement; Condition Variables prevent context switching"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] Shared memory is faster; message passing is easier to implement and suited for smaller amounts of data; condition variables are a synchronization technique allowing processes to wait for certain conditions."
+    },
+    {
+      "question": "A process has 4 user-level threads mapped under the Many-to-One model on a 4-core CPU. If Thread 1 executes a blocking system call, how many of the remaining 3 threads can execute in parallel on the other CPU cores?",
+      "options": [
+        "0 threads, because all user threads map to a single kernel thread so one blocking call blocks all of them",
+        "1 thread, because only the primary thread continues running",
+        "3 threads, because each remaining core automatically takes one user thread",
+        "4 threads, because user-level threads bypass the kernel completely"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] In the Many-to-One model, one thread blocking causes all threads to block, and multiple threads cannot run in parallel on a multicore system because only one thread can be in the kernel at a time."
+    },
+    {
+      "question": "[Problem] Four processes are scheduled using Preemptive SJF (Shortest-Remaining-Time-First): P0 (AT=0, BT=5), P1 (AT=1, BT=3), P2 (AT=2, BT=8), P3 (AT=3, BT=6). What is the Average Waiting Time?",
+      "options": [
+        "4.0 ms",
+        "5.0 ms",
+        "6.5 ms",
+        "10.5 ms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] SRTF Gantt: P0(0-1), P1(1-4), P0(4-8), P3(8-14), P2(14-22). Completion: P0=8, P1=4, P2=22, P3=14. TAT = CT - AT: P0=8, P1=3, P2=20, P3=11 (Avg TAT=10.5). WT = TAT - BT: P0=3, P1=0, P2=12, P3=5. Avg WT = (3+0+12+5)/4 = 5.0 ms."
+    },
+    {
+      "question": "[Problem] Five processes are scheduled using Preemptive Priority Scheduling (smaller value = higher priority): P1 (AT=0, BT=5, Pr=4), P2 (AT=1, BT=3, Pr=3), P3 (AT=2, BT=8, Pr=1), P4 (AT=4, BT=4, Pr=5), P5 (AT=6, BT=2, Pr=2). What is the Average Waiting Time?",
+      "options": [
+        "7.6 ms",
+        "8.2 ms",
+        "12.0 ms",
+        "12.6 ms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] Preemptive Priority Gantt: P1(0-1), P2(1-2), P3(2-10), P5(10-12), P2(12-14), P1(14-18), P4(18-22). TAT: P1=18, P2=13, P3=8, P4=18, P5=6 (Avg TAT=12.6). WT = TAT - BT: P1=13, P2=10, P3=0, P4=14, P5=4. Avg WT = (13+10+0+14+4)/5 = 8.2 ms. (Note: 7.6 ms is the non-preemptive result!)"
+    },
+    {
+      "question": "[Problem] Main memory initially contains free holes in order: 100 KB, 500 KB, 200 KB, 300 KB, 600 KB, and 350 KB. Four processes arrive in order: P1 = 212 KB, P2 = 417 KB, P3 = 112 KB, and P4 = 426 KB. Under which memory allocation algorithm(s) are ALL four processes successfully allocated?",
+      "options": [
+        "First-Fit and Best-Fit",
+        "Best-Fit only",
+        "Worst-Fit only",
+        "All three algorithms allocate all four processes"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] In First-Fit and Worst-Fit, P4 (426 KB) cannot be allocated because no single remaining hole is >= 426 KB. Only Best-Fit successfully allocates all four processes (placing P4 into the 600 KB hole)."
+    },
+    {
+      "question": "In a Resource-Allocation Graph, R1 has 2 instances (assigned to P2 and P3) and R2 has 2 instances (assigned to P1 and P4). P1 requests R1, and P3 requests R2, while P2 and P4 request no additional resources. What is the state of this system?",
+      "options": [
+        "Deadlock, because any cycle in a Resource-Allocation Graph guarantees a deadlock",
+        "Deadlock, because all instances of R1 and R2 are currently allocated",
+        "No deadlock, because even though a cycle (P1 -> R1 -> P3 -> R2 -> P1) exists, P2 and P4 can finish and release their instances of R1 and R2",
+        "No deadlock, because there is no cycle in the graph"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] Although the graph contains a cycle, each resource has multiple instances and P2 and P4 are not waiting on any resource; once they finish and release their instances of R1 and R2, P1 and P3 can proceed."
+    },
+    {
+      "question": "Regarding magnetic disk structure and performance, which statement is completely TRUE?",
+      "options": [
+        "Logical blocks are mapped sequentially starting at Sector 0 on the outermost cylinder moving inward, and Disk Bandwidth is the total bytes transferred divided by the total time between the first service request and the last transfer completion",
+        "Logical blocks are mapped starting from the innermost cylinder moving outward, and Disk Bandwidth equals Seek Time plus Rotational Latency",
+        "Logical blocks are mapped randomly across cylinders, and Transfer Rate is identical to Positioning Time",
+        "SSDs have higher rotational latency than HDDs because they use semiconductor flash memory with moving platters"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 11] Sector 0 is the first sector of the first track on the outermost cylinder and mapping proceeds from outermost to innermost. Disk bandwidth = total bytes transferred / total time between first request and completion of the last transfer."
+    }
+  ]
+}
