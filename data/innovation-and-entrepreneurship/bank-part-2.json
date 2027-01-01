@@ -1,0 +1,391 @@
+{
+  "title": "Innovation and Entrepreneurship - Question Bank Part 2",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "Why is Facebook used in the lectures as a classic example of scalability in technological entrepreneurship?",
+      "options": [
+        "It owns physical retail stores in every country",
+        "It serves billions of users with a relatively low marginal cost per added user",
+        "It avoids relying on software and algorithms",
+        "It only operates in a local neighborhood market"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] Scalability means a technology company can serve a rapidly growing number of customers without a proportional increase in costs, as Facebook serves billions of users at a low marginal cost."
+    },
+    {
+      "question": "According to the Tesla analytical case study, what key strategic lesson helped Tesla succeed?",
+      "options": [
+        "Competing strictly through the lowest possible price",
+        "Starting in a niche luxury market first and investing long-term in charging infrastructure",
+        "Avoiding brand building until mass-market adoption",
+        "Relying exclusively on traditional gasoline distribution networks"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] Tesla succeeded through technological innovation, positioning itself in the luxury car niche first, building a strong brand, and making long-term investments in charging station infrastructure."
+    },
+    {
+      "question": "In the 5 Whys business example analyzing declining sales, repeatedly asking \"Why?\" uncovered which true root cause?",
+      "options": [
+        "Weak customer service only",
+        "High operational costs reducing profits and marketing budgets",
+        "Lack of social media presence",
+        "Too many product features"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Tracing declining sales through five iterations showed fewer buyers -> limited marketing -> insufficient budget -> declining profits -> high operational costs as the true root cause."
+    },
+    {
+      "question": "Which statement accurately describes the origin and application of the \"5 Whys\" technique?",
+      "options": [
+        "It was created by Apple and must always stop at exactly five questions",
+        "It was developed by Toyota and may require 3 or 7 iterations depending on the problem",
+        "It is used exclusively to calculate startup valuation",
+        "It focuses on treating visible symptoms quickly rather than underlying causes"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] The 5 Whys technique was developed by Toyota within the Toyota Production System to uncover root causes, and it does not strictly have to be five times—sometimes 3 or 7 iterations are needed."
+    },
+    {
+      "question": "An entrepreneur merges a specialty coffee shop with a co-working space into a single business model. Which SCAMPER element does this represent?",
+      "options": [
+        "Substitute",
+        "Combine",
+        "Eliminate",
+        "Reverse"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] In the SCAMPER technique, 'C' stands for Combine, illustrated in the lecture by merging a café and a co-working space into one offering."
+    },
+    {
+      "question": "When validating a problem through customer surveys and interviews, what best practice is recommended?",
+      "options": [
+        "Pitch your product immediately during interviews and collect 5–10 survey responses",
+        "Collect at least 50–100 initial survey responses and avoid pitching your solution too early in interviews",
+        "Rely solely on friends' opinions to save time",
+        "Start coding the product before gathering customer responses"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Problem validation recommends collecting at least 50–100 responses initially in surveys and avoiding pitching your solution too early during customer interviews."
+    },
+    {
+      "question": "In the Business Model Canvas, how are the Customer Segments of Uber and Nike classified respectively?",
+      "options": [
+        "Mass Market and Niche Market",
+        "Multi-sided Market and Segmented Market",
+        "Niche Market and Mass Market",
+        "Segmented Market and Multi-sided Market"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] Uber operates a Multi-sided Market connecting two interdependent groups (drivers and riders), whereas Nike uses a Segmented Market serving distinct groups such as amateurs and professional athletes."
+    },
+    {
+      "question": "In the Business Model Canvas, IKEA offering self-assembly furniture and Rolex targeting luxury watch buyers represent which respective concepts?",
+      "options": [
+        "Lower price Value Proposition and Niche Market Customer Segment",
+        "Risk reduction Value Proposition and Mass Market Customer Segment",
+        "Innovation Value Proposition and Multi-sided Market Customer Segment",
+        "Better performance Value Proposition and Segmented Market"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] IKEA exemplifies delivering Value Proposition through a lower price via self-assembly, while Rolex exemplifies targeting a Niche Market Customer Segment."
+    },
+    {
+      "question": "In the Business Model Canvas analysis of Spotify, music rights and recommendation algorithms are classified under:",
+      "options": [
+        "Key Activities",
+        "Key Resources",
+        "Channels",
+        "Customer Relationships"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] Spotify's Key Resources consist of its technology platform, music licensing rights, and recommendation algorithms, whereas app development and rights management are Key Activities."
+    },
+    {
+      "question": "Netflix retaining subscribers through AI-powered content recommendations and a seamless user experience is an example of which Business Model Canvas element?",
+      "options": [
+        "Key Partners",
+        "Cost Structure",
+        "Customer Relationships",
+        "Channels"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Customer Relationships define how a company builds and maintains connections with customers—such as Netflix using AI-based recommendations and an easy experience."
+    },
+    {
+      "question": "In the Luxor medical appointment booking app case study, all 50 million patients in Egypt represent TAM, while the 1 million online-active residents of Luxor Governorate represent:",
+      "options": [
+        "SOM (Serviceable Obtainable Market)",
+        "SAM (Serviceable Available Market)",
+        "Total Global Demand",
+        "Direct Competitors"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] SAM (Serviceable Available Market) is the specific segment you can realistically target (1 million Luxor residents using online services), while SOM is the realistic share captured in year one (50,000)."
+    },
+    {
+      "question": "Which formula accurately expresses customer Value in the context of Competitive Advantage?",
+      "options": [
+        "Value = Price + Cost",
+        "Value = Benefit - Cost",
+        "Value = Revenue / Customers",
+        "Value = Benefit × Cost"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] The competitive advantage value equation is defined as Value = Benefit - Cost."
+    },
+    {
+      "question": "A medical booking app tailored exclusively for Upper Egypt governorates with a simple Arabic interface and WhatsApp booking confirmation relies primarily on which type of competitive advantage?",
+      "options": [
+        "Cost Advantage",
+        "Niche Focus",
+        "Mass Market Distribution",
+        "Price War Strategy"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] Focusing deeply on an underserved local region (Upper Egypt) with localized features represents a Niche Focus competitive advantage that large players struggle to replicate."
+    },
+    {
+      "question": "In Porter's Five Forces analysis of the food delivery market (such as Talabat), home cooking is classified under which force?",
+      "options": [
+        "Supplier Power",
+        "New Entrants",
+        "Substitutes",
+        "Rivalry Among Existing Competitors"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 4] In the Talabat food delivery case study, home cooking acts as an alternative way to satisfy the same need, making it a Substitute under Porter's Five Forces."
+    },
+    {
+      "question": "In a SWOT analysis for a new Egyptian tech startup, \"limited funding\" and \"digital transformation in Egypt\" are categorized respectively as:",
+      "options": [
+        "Threat and Strength",
+        "Weakness and Opportunity",
+        "Weakness and Threat",
+        "Strength and Opportunity"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] Limited funding is an internal Weakness, while nationwide digital transformation is an external Opportunity."
+    },
+    {
+      "question": "If a startup wants to manually test how a service works with real users before writing software, which type of MVP should it choose?",
+      "options": [
+        "Landing Page MVP",
+        "Concierge MVP",
+        "Prototype MVP",
+        "Full Commercial Release"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] Choosing the MVP type depends on the goal: a Landing Page tests demand, a Concierge MVP tests the service manually, and a Prototype tests user experience."
+    },
+    {
+      "question": "A startup launches a gaming MVP, measures user behavior, discovers users mainly enjoy the chat feature, and shifts into a social networking app. This strategic shift is called:",
+      "options": [
+        "Persevere",
+        "Pivot",
+        "Bootstrapping",
+        "Penetration"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] In the Learn phase of the Build-Measure-Learn cycle, changing the product's direction based on user data is known as a Pivot, whereas continuing on the same path is Persevere."
+    },
+    {
+      "question": "How did Dropbox validate demand for its file-sharing product before building the full technical infrastructure?",
+      "options": [
+        "By opening physical retail offices",
+        "By releasing a simple demo video explaining the concept and collecting thousands of signups",
+        "By launching a complete mobile and desktop suite globally",
+        "By offering free hardware drives to universities"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] Dropbox used a simple demo video as its MVP to explain the idea and gather thousands of user registrations, validating demand before investing in full development."
+    },
+    {
+      "question": "When defining an MVP for an online e-commerce store, which combination includes ONLY core features?",
+      "options": [
+        "Product listing and add to cart",
+        "AI recommendations and live chat",
+        "Customer reviews and promotional banners",
+        "Loyalty points and video reviews"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 5] Following the golden rule of minimum core features, an e-commerce MVP keeps only essential functions (product listing and add to cart), deferring reviews, AI suggestions, and chat."
+    },
+    {
+      "question": "During the \"Measure\" step of an MVP launch, which mistake causes misleading conclusions?",
+      "options": [
+        "Tracking repeat usage",
+        "Measuring conversion rate and completed orders",
+        "Measuring only raw website visitor counts while ignoring actual orders",
+        "Collecting structured user feedback"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] Measuring only visitor traffic is a common mistake; meaningful MVP measurement tracks actionable metrics such as actual orders, conversion rate, and repeat usage."
+    },
+    {
+      "question": "A smart headphones project sets a $100,000 crowdfunding goal and raises $90,000. What amount does the founder receive on Kickstarter versus Indiegogo (Flexible Funding)?",
+      "options": [
+        "$90,000 on Kickstarter and $0 on Indiegogo",
+        "$0 on Kickstarter and $90,000 on Indiegogo",
+        "$90,000 on both platforms",
+        "$0 on both platforms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Kickstarter uses an All-or-Nothing model (raising $90k out of $100k yields $0), whereas Indiegogo's Flexible Funding allows the founder to keep the $90,000 raised."
+    },
+    {
+      "question": "If a startup has a Pre-money valuation of $1,000,000 and receives a $200,000 investment, what are the Post-money valuation and the investor's equity share?",
+      "options": [
+        "$1,200,000 Post-money valuation and 20% equity",
+        "$1,200,000 Post-money valuation and 16.6% equity",
+        "$800,000 Post-money valuation and 25% equity",
+        "$1,000,000 Post-money valuation and 16.6% equity"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Post-money = $1,000,000 + $200,000 = $1,200,000. The investor's equity share = $200,000 / $1,200,000 = 16.6%."
+    },
+    {
+      "question": "When a startup raises successive funding rounds effectively, what happens to the founder's ownership percentage and the company's total value?",
+      "options": [
+        "Founder ownership increases while company value decreases",
+        "Founder ownership decreases while total company value increases",
+        "Both founder ownership and company value remain unchanged",
+        "Both founder ownership and company value decrease"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] With each funding round, the founder's ownership percentage is diluted (decreases), while the overall company valuation increases if the funding drives effective growth."
+    },
+    {
+      "question": "Spotify launching with a free tier to attract users quickly, versus Apple charging high prices backed by high value, illustrates which two market-entry pricing strategies?",
+      "options": [
+        "Premium Pricing and Cost-Plus Pricing",
+        "Penetration Pricing and Premium Pricing",
+        "Dynamic Pricing and Bundling Pricing",
+        "Skimming Pricing and Discount Pricing"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Penetration Pricing uses a very low or free initial price to enter the market (Spotify), whereas Premium Pricing combines a high price with high perceived value (Apple)."
+    },
+    {
+      "question": "Which pairing correctly matches each product category to its most effective digital marketing channel?",
+      "options": [
+        "Clothing -> LinkedIn, B2B -> TikTok, Entertainment -> Instagram",
+        "Clothing -> Instagram, B2B -> LinkedIn, Entertainment -> TikTok",
+        "Clothing -> TikTok, B2B -> Instagram, Entertainment -> LinkedIn",
+        "Clothing -> Email only, B2B -> Facebook only, Entertainment -> LinkedIn"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Channel selection depends on product fit: visual clothing brands perform best on Instagram, B2B services on LinkedIn, and entertainment content on TikTok."
+    },
+    {
+      "question": "Optimizing website loading speed, mobile responsiveness, XML sitemaps, crawlability, and HTTPS security belongs to which category of SEO?",
+      "options": [
+        "On-Page SEO",
+        "Off-Page SEO",
+        "Technical SEO",
+        "Paid Search Advertising"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 7] Technical SEO focuses on improving the website's underlying technical infrastructure—speed, mobile-friendliness, sitemaps, crawlability, and HTTPS security—to enhance indexing and performance."
+    },
+    {
+      "question": "Earning backlinks from reputable blogs, generating social signals, and gaining brand mentions on news websites primarily strengthen which type of SEO and objective?",
+      "options": [
+        "On-Page SEO to improve keyword density",
+        "Off-Page SEO to build website authority and trust on Google",
+        "Technical SEO to improve server speed",
+        "Content Funnel Awareness only"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Off-Page SEO involves external signals—backlinks, social signals, and brand mentions—aimed at building credibility and authority on Google."
+    },
+    {
+      "question": "In a Facebook Ads Funnel, which sequence correctly pairs ad content with Cold, Warm, and Hot audiences?",
+      "options": [
+        "Discount (Cold) -> Intro video (Warm) -> Testimonial (Hot)",
+        "Intro video (Cold) -> Testimonial (Warm) -> Discount (Hot)",
+        "Testimonial (Cold) -> Discount (Warm) -> Intro video (Hot)",
+        "Discount (Cold) -> Testimonial (Warm) -> Intro video (Hot)"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] An effective Ads Funnel introduces the brand to Cold audiences with an intro video, builds trust with Warm audiences using testimonials, and converts Hot audiences with a discount offer."
+    },
+    {
+      "question": "In the AARRR (Pirate Metrics) model, \"Daily Active Users\" and \"return rate\" are key performance indicators (KPIs) for which stage?",
+      "options": [
+        "Acquisition",
+        "Activation",
+        "Retention",
+        "Referral"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 8] Retention measures whether users come back repeatedly (e.g., TikTok), tracked through KPIs such as Daily Active Users (DAU) and return rate."
+    },
+    {
+      "question": "A food delivery startup introduces an \"Invite a friend and get a discount\" campaign and tracks its Viral Coefficient. Which AARRR stage is it targeting?",
+      "options": [
+        "Acquisition",
+        "Activation",
+        "Revenue",
+        "Referral"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 8] The Referral stage encourages existing users to recommend the product to others through invite programs and rewards, measured by invites sent and the Viral Coefficient."
+    },
+    {
+      "question": "A startup spends 2,000 EGP on ads to acquire 40 customers. Each customer spends 150 EGP per order and buys 4 times. What are CAC and LTV, and what does the golden rule indicate?",
+      "options": [
+        "CAC = 50 EGP, LTV = 600 EGP; profitable and scalable because LTV > CAC",
+        "CAC = 80 EGP, LTV = 150 EGP; unprofitable because CAC > LTV",
+        "CAC = 50 EGP, LTV = 150 EGP; break-even only",
+        "CAC = 600 EGP, LTV = 50 EGP; unprofitable because CAC > LTV"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 8] CAC = 2,000 / 40 = 50 EGP per customer. LTV = 150 × 4 = 600 EGP. According to the golden rule, since LTV (600) > CAC (50), the business is profitable and scalable."
+    },
+    {
+      "question": "If a website receives 1,000 visitors and 50 make a purchase, what is the Conversion Rate and how can it be improved?",
+      "options": [
+        "20%; improved by increasing ad spending only",
+        "5%; improved through a strong landing page, clear offer, and easy UX",
+        "0.5%; improved by removing pricing details",
+        "50%; improved through SEO backlinks only"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] Conversion Rate = (50 / 1,000) × 100 = 5%. It is optimized through a strong landing page, a clear offer, and an easy user experience."
+    },
+    {
+      "question": "What is the fundamental difference between Branding and Marketing?",
+      "options": [
+        "Branding is short-term campaigns, while Marketing is long-term identity",
+        "Branding builds a long-term mental image and identity, while Marketing uses short/medium-term campaigns to attract customers",
+        "Branding only involves choosing a logo, while Marketing replaces customer experience",
+        "Branding increases price sensitivity, while Marketing eliminates brand loyalty"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] Branding is a long-term process of building identity and mental image (which reduces price sensitivity and increases loyalty), while Marketing focuses on short/medium-term campaigns to attract customers."
+    },
+    {
+      "question": "According to Lecture 9 on Pitch Decks, which statement is considered a \"disaster\" on the Competition slide, and which Team-Idea pair is considered \"risky\"?",
+      "options": [
+        "Dividing direct vs indirect competitors; Strong team + average idea",
+        "Claiming \"We have no competitors\"; Average team + great idea",
+        "Comparing price and quality; Strong team + great idea",
+        "Analyzing indirect substitutes; Strong team + average idea"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Saying \"We have no competitors\" is a disaster that signals market ignorance, and the team golden rule states that an average team with a great idea is risky, whereas a strong team with an average idea is an opportunity."
+    },
+    {
+      "question": "In advanced pitch persuasion skills, what determines the fate of a pitch during the first 30 seconds, and how are emotion and logic combined?",
+      "options": [
+        "A detailed financial balance sheet; emotion comes from numbers and logic from the logo",
+        "A strong Hook; emotion comes from storytelling around the problem and logic comes from numbers",
+        "Reading all slides verbatim; emotion and logic should never be mixed",
+        "Asking for funding immediately; skipping the problem slide entirely"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] The first 30 seconds determine a pitch's fate via a strong Hook, and persuasive pitches blend emotional selling (storytelling about the problem) with logical selling (real numbers)."
+    }
+  ]
+}

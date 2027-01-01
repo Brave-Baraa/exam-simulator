@@ -88,5 +88,76 @@
         "shuffle": false
       }
     ]
+  },
+  {
+    "id": "innovation-and-entrepreneurship",
+    "name": "Innovation and Entrepreneurship",
+    "models": [
+      {
+        "id": "ie-quiz2",
+        "tag": "Quiz 2",
+        "title": "Quiz 2",
+        "description": "Official Dr. Quiz 2 questions for Innovation and Entrepreneurship.",
+        "file": "data/innovation-and-entrepreneurship/quiz2.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "30 Questions",
+        "shuffle": true
+      },
+      {
+        "id": "ie-bank-part-1",
+        "tag": "Bank Part 1",
+        "title": "Question Bank - Part 1",
+        "description": "Deduplicated official Question Bank questions covering core course concepts.",
+        "file": "data/innovation-and-entrepreneurship/bank-part-1.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "35 Questions",
+        "shuffle": true
+      },
+      {
+        "id": "ie-bank-part-2",
+        "tag": "Bank Part 2",
+        "title": "Question Bank - Part 2",
+        "description": "Advanced lecture-based Question Bank covering all 10 lectures, calculations, and case studies.",
+        "file": "data/innovation-and-entrepreneurship/bank-part-2.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "35 Questions",
+        "shuffle": true
+      },
+      {
+        "id": "ie-hardest-bank",
+        "tag": "Hardest Bank",
+        "title": "Hardest Bank Questions (15 Qs)",
+        "description": "The 15 toughest questions selected across Quiz 2 and the entire Question Bank.",
+        "file": "data/innovation-and-entrepreneurship/hardest-bank.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "15 Questions",
+        "shuffle": true
+      },
+      {
+        "id": "ie-ai-hard",
+        "tag": "AI Hard",
+        "title": "AI Hard Model (15 Qs)",
+        "description": "15 high-difficulty scenario and calculation questions generated strictly from Lectures 1–10.",
+        "file": "data/innovation-and-entrepreneurship/ai-hard.json",
+        "durationMinutes": 120,
+        "questionCountLabel": "15 Questions",
+        "shuffle": true
+      },
+      {
+        "id": "ie-mixed-bank",
+        "tag": "Mixed Bank",
+        "title": "Mixed Exam Simulator (40 Qs)",
+        "description": "Draws 40 random questions from Quiz 2, Bank Part 1, and Bank Part 2 every attempt.",
+        "type": "mixed",
+        "sources": [
+          "data/innovation-and-entrepreneurship/quiz2.json",
+          "data/innovation-and-entrepreneurship/bank-part-1.json",
+          "data/innovation-and-entrepreneurship/bank-part-2.json"
+        ],
+        "count": 40,
+        "durationMinutes": 120,
+        "shuffle": true
+      }
+    ]
   }
 ]

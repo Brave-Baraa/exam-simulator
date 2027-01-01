@@ -1,0 +1,171 @@
+{
+  "title": "Innovation and Entrepreneurship - AI Hard Model",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "A developer uses personal savings to build a custom website for one local bakery, aiming for a stable monthly income without expanding beyond the neighborhood. Why does this venture NOT qualify as a technology startup?",
+      "options": [
+        "Because it uses software and personal savings",
+        "Because every technology startup must receive government funding first",
+        "Because it targets stable local income rather than rapid growth and a scalable regional or global business model",
+        "Because bakeries cannot use digital tools"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] A technology startup is a temporary organization searching for a repeatable, highly scalable business model targeting rapid growth in regional or global markets, whereas a local venture aiming for stable income is a traditional business."
+    },
+    {
+      "question": "A retail bank removes physical branch waiting lines by moving account openings online and replaces cash fees with digital wallet payments. Which two SCAMPER actions are applied respectively?",
+      "options": [
+        "Adapt and Reverse",
+        "Eliminate and Substitute",
+        "Combine and Modify",
+        "Put to another use and Reverse"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] In the SCAMPER framework, removing unnecessary steps (waiting lines) represents Eliminate (E), while replacing manual/cash payment with digital payment represents Substitute (S)."
+    },
+    {
+      "question": "A student team interviews five close friends who enthusiastically praise their app idea, skips market surveys, and immediately starts writing code. Which set of problem-validation mistakes did the team commit?",
+      "options": [
+        "Focusing too much on Google Trends and competitor pricing",
+        "Collecting too many survey responses before designing a logo",
+        "Using the 5 Whys technique instead of Brainstorming",
+        "Relying only on friends' opinions and building before validating with at least 50-100 survey responses"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 2] Common entrepreneurial mistakes include relying only on friends' opinions and starting to build before validating the problem through proper customer interviews and at least 50-100 initial survey responses."
+    },
+    {
+      "question": "In the Business Model Canvas analysis of Spotify, record labels (music production companies) and telecom providers belong to ______, while app development and user data analysis belong to ______.",
+      "options": [
+        "Key Partners; Key Activities",
+        "Key Resources; Channels",
+        "Customer Segments; Cost Structure",
+        "Customer Relationships; Revenue Streams"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] In Spotify's Business Model Canvas, record labels, artists, and telecom companies are Key Partners, whereas developing the app, managing music rights, and analyzing user data are Key Activities."
+    },
+    {
+      "question": "According to Lecture 3, offering product warranties, delivering faster processors like Intel, and serving everyone like Coca-Cola correspond respectively to:",
+      "options": [
+        "Innovation, Niche Market, and Multi-sided Market",
+        "Ease of use, Lower price, and Segmented Market",
+        "Risk reduction, Better performance, and Mass Market",
+        "Cost Structure, Key Resources, and Niche Market"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Warranties illustrate Risk Reduction and Intel processors illustrate Better Performance (both types of Value Proposition), while Coca-Cola exemplifies a Mass Market Customer Segment."
+    },
+    {
+      "question": "In the Netflix vs. Blockbuster case study, Blockbuster disappeared despite its massive store network while Netflix won through subscription convenience and modern technology. What key strategic insight does Lecture 4 highlight from this case?",
+      "options": [
+        "Larger budgets always guarantee market survival",
+        "Competitors are not defeated by force, but by innovation",
+        "Indirect competitors cannot threaten established market leaders",
+        "Lowering rental prices is the only way to beat subscription models"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] The Netflix vs. Blockbuster comparison demonstrates that incumbents are not defeated by brute force or size, but through business model and technological innovation."
+    },
+    {
+      "question": "In Porter's Five Forces analysis of the Luxor medical appointment booking app case study, how are direct phone calls to clinics and doctors classified respectively?",
+      "options": [
+        "Low-level New Entrants and High-level Customer Power",
+        "Direct Competitors and High-level Customer Power",
+        "Medium-level Rivalry and Low-level Substitutes",
+        "High-level Substitutes and Medium-level Supplier Power"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 4] In the solved Luxor medical booking case study, direct phone booking acts as a High-level Substitute, while doctors represent Medium-level Supplier Power."
+    },
+    {
+      "question": "Before launching a medicine delivery MVP, a founder tests three assumptions: people lack time to buy medicine, a delivery app solves this issue, and users will pay delivery fees. What are these three hypotheses called, and which statement best expresses a strong Core Value Proposition?",
+      "options": [
+        "Problem, Solution, and Payment hypotheses; \"Delivering medicine within 30 minutes\"",
+        "Market, Branding, and Referral hypotheses; \"A new delivery app\"",
+        "Pricing, Retention, and Funding hypotheses; \"Medicine shopping online\"",
+        "Technical, Legal, and Scaling hypotheses; \"Full pharmacy ecosystem\""
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 5] Step 2 of building an MVP formulates Problem, Solution, and Payment hypotheses, and Step 3 defines a sharp Core Value Proposition (e.g., \"Delivering medicine within 30 minutes\" rather than a vague \"delivery app\")."
+    },
+    {
+      "question": "An education team wants to test whether students want an online course before filming lessons, while a food delivery founder takes orders through Instagram DMs instead of coding an app. Which MVP fits the education team, and why does the Instagram page count as a true MVP?",
+      "options": [
+        "A full mobile app; because Instagram has built-in payment gateways",
+        "A Concierge MVP; because social media replaces market research completely",
+        "A Landing Page with a signup button; because the Instagram page validates real demand simply and cheaply without building a complex system",
+        "A Prototype only; because MVPs must never involve manual order handling"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] A Landing Page with a signup button tests demand for an education platform, and receiving food orders via Instagram messages is a valid MVP because it tests real demand using simple, low-cost tools instead of overbuilding."
+    },
+    {
+      "question": "An angel investor invests $500,000 into a startup in exchange for 20% equity calculated on the Post-money valuation. What are the startup's Post-money and Pre-money valuations?",
+      "options": [
+        "Post-money = $2,000,000 and Pre-money = $1,500,000",
+        "Post-money = $2,500,000 and Pre-money = $2,000,000",
+        "Post-money = $3,000,000 and Pre-money = $2,500,000",
+        "Post-money = $2,500,000 and Pre-money = $3,000,000"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Since Investor Share = Investment / Post-money, 20% (0.20) = $500,000 / Post-money, giving Post-money = $2,500,000. Using Post-money = Pre-money + Investment, Pre-money = $2,500,000 - $500,000 = $2,000,000."
+    },
+    {
+      "question": "Startups must balance Cash, Growth, and Ownership. What key financing lesson is illustrated by Peter Thiel's first investment in Facebook?",
+      "options": [
+        "Giving up roughly 10% equity for $500,000 to the right investor at a low early valuation can unlock massive growth",
+        "Founders should never give up any equity regardless of growth potential",
+        "Startups must wait until Series A before accepting their first external investor",
+        "Crowdfunding is always superior to early angel investment for tech platforms"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] Peter Thiel invested $500,000 for roughly 10% of Facebook, demonstrating that choosing the right investor and giving up a small percentage—even at a low early valuation—can drive massive long-term success."
+    },
+    {
+      "question": "A perfume e-commerce site publishes an article titled \"Best Summer Men's Perfume\" with H1/H2 headings, Alt Text on images, and internal links, yet its Google ranking drops because pages load very slowly and users leave. Which SEO types correspond to the article elements and the ranking drop respectively?",
+      "options": [
+        "Off-Page SEO and On-Page SEO",
+        "Technical SEO and Off-Page SEO",
+        "Content Funnel and Social Signals",
+        "On-Page SEO for the article elements and Technical SEO for the slow loading speed"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 7] Keywords, H1/H2 headings, image Alt Text, and internal links are On-Page SEO elements, whereas website loading speed affecting user drop-off and search ranking falls under Technical SEO."
+    },
+    {
+      "question": "A startup spends 4,000 EGP on ads that bring 2,000 visitors with a 4% Conversion Rate. Each customer spends an average of 300 EGP per order and buys 2 times. What are the number of customers, CAC, and LTV?",
+      "options": [
+        "40 customers, CAC = 100 EGP, LTV = 300 EGP",
+        "80 customers, CAC = 200 EGP, LTV = 600 EGP",
+        "80 customers, CAC = 50 EGP, LTV = 600 EGP",
+        "50 customers, CAC = 80 EGP, LTV = 300 EGP"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 8] Customers = 2,000 × 4% = 80 customers. CAC = 4,000 / 80 = 50 EGP per customer. LTV = 300 × 2 = 600 EGP. Since LTV (600) > CAC (50), the business is profitable and scalable."
+    },
+    {
+      "question": "Nike sells \"achievement,\" McDonald's sells \"speed and consistency,\" and Apple sells \"luxury and status.\" Alongside Visual Identity and Customer Experience, which two components complete the four core elements of Branding?",
+      "options": [
+        "SEO Keywords and Backlinks",
+        "Brand Message and Tone of Voice",
+        "CAC and Conversion Rate",
+        "Penetration Pricing and Ads Funnel"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 8] Branding consists of four core components: Visual Identity, Brand Message, Tone of Voice, and Customer Experience."
+    },
+    {
+      "question": "During an investor pitch Q&A, an investor asks what stops others from copying the startup and what the requested funding will achieve. According to Lecture 9, which answer reflects professional investor readiness?",
+      "options": [
+        "Saying \"We have no competitors\" and asking for general funds to expand",
+        "Reading technical code details and promising profits within one week",
+        "Stating that the global market is $1 trillion and relying only on the product idea",
+        "Citing user experience, supplier network, and execution speed, while tying an exact funding amount to a measurable user target and timeline"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 9] Professional funding asks specify how much, why, and measurable post-funding goals (e.g., $150,000 to reach 50,000 users in 12 months), and defensibility is explained through user experience, supplier network, and execution speed."
+    }
+  ]
+}

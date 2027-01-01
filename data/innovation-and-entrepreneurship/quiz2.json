@@ -1,0 +1,336 @@
+{
+  "title": "Innovation and Entrepreneurship - Quiz 2",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "The relationship between innovation and scalability is that:",
+      "options": [
+        "Every innovation scales",
+        "Scalability requires no innovation",
+        "Effective innovation enables scalability",
+        "They are unrelated"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] Technological entrepreneurship relies on effective technological innovation to deliver a scalable product or service, enabling rapid growth without a proportional increase in costs."
+    },
+    {
+      "question": "Customer interviews aim to:",
+      "options": [
+        "Understand the problem deeply",
+        "Sell the product immediately",
+        "Promote the idea",
+        "Raise investment"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] Customer interviews are a problem validation tool used to understand when users face the problem, how they currently solve it, and what frustrates them, while avoiding pitching the solution too early."
+    },
+    {
+      "question": "Which of the following is an advantage of self-funding?",
+      "options": [
+        "Full control",
+        "Investor pressure",
+        "Loss of control",
+        "Fast growth"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] Bootstrapping (self-funding) gives the founder full control over the business with no dilution of ownership, whereas slow growth and high personal risk are its disadvantages."
+    },
+    {
+      "question": "Which of the following best describes an MVP?",
+      "options": [
+        "A prototype that is never shown to users",
+        "A product with all planned features but lower quality",
+        "A final version released after testing",
+        "The simplest version of a product with only core features to test an idea"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 5] A Minimum Viable Product (MVP) is defined as the simplest version of a product that can be released to test an idea with real users, including only core features."
+    },
+    {
+      "question": "What does Customer Persona mean?",
+      "options": [
+        "Advertisement",
+        "Product",
+        "A detailed description of the ideal customer",
+        "Financial plan"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 4] A Customer Persona is a detailed description of the ideal customer—including demographics, digital behavior, psychological drivers, daily problems, and objections—because products are not built for everyone."
+    },
+    {
+      "question": "In the Build-Measure-Learn cycle, what comes directly after the \"Measure\" phase?",
+      "options": [
+        "Build again",
+        "Launch product globally",
+        "Learn and decide next step",
+        "Add more features"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] In the Build-Measure-Learn cycle, measuring and collecting user data is directly followed by the \"Learn\" phase, where the team decides the next step (to persevere or pivot)."
+    },
+    {
+      "question": "The core value of technology companies lies in:",
+      "options": [
+        "Location",
+        "Equipment",
+        "Intellectual capital",
+        "Buildings"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] Technology companies rely on intellectual capital, meaning their core value lies in software, algorithms, data, and intellectual property rather than physical assets."
+    },
+    {
+      "question": "A solution developed before problem validation increases risk of:",
+      "options": [
+        "Product-market mismatch",
+        "Strong demand",
+        "Market fit",
+        "Higher profits"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] Building a product before validating the problem is one of the biggest entrepreneurial mistakes and increases the risk of a product-market mismatch with no real demand."
+    },
+    {
+      "question": "One key evaluation criterion for an idea is:",
+      "options": [
+        "Market size",
+        "Office location",
+        "Logo color",
+        "Team friendship"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] Key idea evaluation criteria in the scoring matrix include problem significance, market size, customer willingness to pay, feasibility of implementation, competition level, and team expertise."
+    },
+    {
+      "question": "What is a common mistake in market analysis?",
+      "options": [
+        "Analyzing purchasing power",
+        "Assuming a large market guarantees success",
+        "Studying competitors",
+        "Clearly defining the target segment"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] A common mistake in market analysis is assuming that a large market guarantees project success instead of evaluating whether you can realistically capture a share of it."
+    },
+    {
+      "question": "An example of a technology startup is:",
+      "options": [
+        "Local clothing shop",
+        "Uber",
+        "Barber shop",
+        "Neighborhood restaurant"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] Uber is an example of a technology startup because its business model is globally scalable through technology, unlike traditional local businesses such as a neighborhood restaurant."
+    },
+    {
+      "question": "Which of the following is an example of a Revenue Stream?",
+      "options": [
+        "Customer support",
+        "Employee training",
+        "Product design",
+        "Monthly subscription"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 3] Revenue Streams represent how a company generates income from customers, with examples including monthly subscriptions, direct sales, advertising, commissions, and licensing."
+    },
+    {
+      "question": "The professional pitch formula includes:",
+      "options": [
+        "Idea only",
+        "Ads only",
+        "Problem, solution, revenue, advantage",
+        "Design only"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] The professional elevator pitch formula covers the target audience, clear problem, unique solution, business/revenue model, and competitive advantage."
+    },
+    {
+      "question": "Innovation can involve:",
+      "options": [
+        "Only inventing new products",
+        "Copying competitors",
+        "Ignoring feedback",
+        "Improving existing products"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 1] Innovation does not always mean inventing something completely new; it can involve improving existing products, refining a business model, or enhancing user experience."
+    },
+    {
+      "question": "Series A is used for:",
+      "options": [
+        "Testing the idea",
+        "Reducing customers",
+        "Ending the project",
+        "Growth and expansion"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 6] Series A is the funding stage focused on growth, scaling, product improvement, and customer expansion after operations and early revenues begin."
+    },
+    {
+      "question": "A key question in surveys is:",
+      "options": [
+        "Is my logo attractive?",
+        "Would you pay for a solution?",
+        "Should I expand globally?",
+        "Do you like my idea?"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Suggested problem validation survey questions focus on whether respondents experience the problem, how often, how they currently solve it, and whether they would pay for a solution."
+    },
+    {
+      "question": "One strong source of business ideas is:",
+      "options": [
+        "Random guessing",
+        "Government regulations only",
+        "Everyday problems",
+        "Competitor copying only"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] Everyday problems and daily frustrations are among the most powerful sources of entrepreneurial ideas."
+    },
+    {
+      "question": "A startup is temporary because it:",
+      "options": [
+        "Is searching for a repeatable business model",
+        "Has no customers",
+        "Will fail",
+        "Avoids funding"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] A startup is defined as a temporary organization because it operates in an experimental phase searching for a repeatable and scalable business model."
+    },
+    {
+      "question": "Pre-money valuation is:",
+      "options": [
+        "Company value before investment",
+        "Sales value",
+        "Company value after investment",
+        "Profit value"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] Pre-money valuation is the value of a company before receiving external investment, while post-money valuation is its value after adding the investment."
+    },
+    {
+      "question": "A strong ecosystem leads to:",
+      "options": [
+        "Higher failure",
+        "Reduced funding",
+        "Zero risk",
+        "Faster startup growth"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 1] The startup ecosystem is the environment of entrepreneurs, investors, incubators, universities, government policies, and customers that supports startup creation and faster growth."
+    },
+    {
+      "question": "One major reason startups fail is:",
+      "options": [
+        "Strong marketing",
+        "Real market demand",
+        "Strong team",
+        "Running out of cash"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 1] Running out of cash is one of the primary reasons startups fail, alongside lack of real market need, an incomplete or weak team, poor marketing, and improper pricing."
+    },
+    {
+      "question": "Kickstarter platform is based on:",
+      "options": [
+        "Bank financing",
+        "Loans",
+        "All-or-Nothing",
+        "Flexible funding"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Kickstarter's key feature is its All-or-Nothing model: if the funding goal is not reached, no funds are received; if reached, the full amount is collected."
+    },
+    {
+      "question": "A disadvantage of Venture Capital is:",
+      "options": [
+        "No support",
+        "No risk",
+        "Pressure for rapid growth",
+        "Low funding"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] While Venture Capital offers large funding and strong networks, its key disadvantages are pressure for rapid growth and losing greater control over the company."
+    },
+    {
+      "question": "Eye contact helps to:",
+      "options": [
+        "Reduce time",
+        "End pitch",
+        "Build trust",
+        "Confuse audience"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] Eye contact is an essential body language element in delivering an elevator pitch professionally, helping connect with the listener and build trust."
+    },
+    {
+      "question": "What is meant by Bootstrapping?",
+      "options": [
+        "Government funding",
+        "Bank financing",
+        "Investor funding",
+        "Self-funding by the founder"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 6] Bootstrapping refers to self-funding a venture using the founder's personal savings and the company's own generated profits."
+    },
+    {
+      "question": "If Pre-money = $1M and investment = $250k, the investor share is:",
+      "options": [
+        "25%",
+        "33%",
+        "16.6%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 6] Post-money valuation = Pre-money ($1,000,000) + Investment ($250,000) = $1,250,000. The investor equity share is $250,000 / $1,250,000 = 20%."
+    },
+    {
+      "question": "An entrepreneurial idea is best described as:",
+      "options": [
+        "A validated customer need",
+        "A concept or assumption",
+        "A confirmed market demand",
+        "A guaranteed profitable project"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] An idea is an untested concept or assumption that may have no demand, whereas an opportunity is a validated market need where customers are willing to pay."
+    },
+    {
+      "question": "Entrepreneurship is the process of:",
+      "options": [
+        "Creating a new venture while assuming risk",
+        "Buying an existing company",
+        "Working in government",
+        "Reducing costs only"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] Entrepreneurship is the process of creating a new venture that delivers economic or social value by exploiting a market opportunity while assuming a certain level of risk."
+    },
+    {
+      "question": "Which of the following is considered a Key Resource?",
+      "options": [
+        "Algorithms and technology",
+        "Customer feedback",
+        "Distribution strategy",
+        "Marketing campaigns"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] Key Resources in the Business Model Canvas are the essential assets needed to operate the venture—including technical assets like algorithms and technology, human resources, financial assets, and intellectual property."
+    },
+    {
+      "question": "Which of the following best defines Market Analysis?",
+      "options": [
+        "Setting product price",
+        "Counting the number of customers only",
+        "Studying competitors only",
+        "Analyzing demand, customer behavior, trends, gaps, and purchasing power"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 4] Market Analysis goes beyond simply counting customers; it encompasses current and projected demand size, customer behavior, market trends, market gaps, and purchasing power."
+    }
+  ]
+}

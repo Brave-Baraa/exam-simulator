@@ -1,0 +1,171 @@
+{
+  "title": "Innovation and Entrepreneurship - Hardest Questions",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "If Pre-money = $1M and investment = $250k, the investor share is:",
+      "options": [
+        "25%",
+        "33%",
+        "16.6%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 6] Post-money valuation = Pre-money ($1,000,000) + Investment ($250,000) = $1,250,000. The investor equity share is $250,000 / $1,250,000 = 20%."
+    },
+    {
+      "question": "The relationship between innovation and scalability is that:",
+      "options": [
+        "Every innovation scales",
+        "Scalability requires no innovation",
+        "Effective innovation enables scalability",
+        "They are unrelated"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] Technological entrepreneurship relies on effective technological innovation to deliver a scalable product or service, enabling rapid growth without a proportional increase in costs."
+    },
+    {
+      "question": "A solution developed before problem validation increases risk of:",
+      "options": [
+        "Product-market mismatch",
+        "Strong demand",
+        "Market fit",
+        "Higher profits"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] Building a product before validating the problem is one of the biggest entrepreneurial mistakes and increases the risk of a product-market mismatch with no real demand."
+    },
+    {
+      "question": "Which of the following is NOT a core principle of Lean Startup?",
+      "options": [
+        "Data-driven decisions",
+        "Continuous experimentation",
+        "Building full products before testing",
+        "Reducing waste"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] Lean Startup principles focus on continuous experimentation, fast learning, data-driven decisions, and reducing waste—explicitly opposing building full products before validating demand."
+    },
+    {
+      "question": "Running out of cash despite having a high-quality product indicates a weakness in:",
+      "options": [
+        "Brand building",
+        "Cash flow management",
+        "Product innovation",
+        "Visual identity"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] Running out of cash is a leading cause of startup failure; when it happens despite a strong product, it points directly to weak cash flow and liquidity management."
+    },
+    {
+      "question": "Angel investors usually invest during:",
+      "options": [
+        "Idea stage",
+        "Early growth stage",
+        "Closure stage",
+        "Expansion stage"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] In the startup funding progression, self-funding (bootstrapping) covers the Idea stage, Angel Investors typically enter during the Early Growth stage, and Venture Capital funds Expansion."
+    },
+    {
+      "question": "In the 5 Whys business example analyzing declining sales, repeatedly asking \"Why?\" uncovered which true root cause?",
+      "options": [
+        "Weak customer service only",
+        "High operational costs reducing profits and marketing budgets",
+        "Lack of social media presence",
+        "Too many product features"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Tracing declining sales through five iterations showed fewer buyers -> limited marketing -> insufficient budget -> declining profits -> high operational costs as the true root cause."
+    },
+    {
+      "question": "In the Business Model Canvas, how are the Customer Segments of Uber and Nike classified respectively?",
+      "options": [
+        "Mass Market and Niche Market",
+        "Multi-sided Market and Segmented Market",
+        "Niche Market and Mass Market",
+        "Segmented Market and Multi-sided Market"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 3] Uber operates a Multi-sided Market connecting two interdependent groups (drivers and riders), whereas Nike uses a Segmented Market serving distinct groups such as amateurs and professional athletes."
+    },
+    {
+      "question": "In the Luxor medical appointment booking app case study, all 50 million patients in Egypt represent TAM, while the 1 million online-active residents of Luxor Governorate represent:",
+      "options": [
+        "SOM (Serviceable Obtainable Market)",
+        "SAM (Serviceable Available Market)",
+        "Total Global Demand",
+        "Direct Competitors"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] SAM (Serviceable Available Market) is the specific segment you can realistically target (1 million Luxor residents using online services), while SOM is the realistic share captured in year one (50,000)."
+    },
+    {
+      "question": "If a startup wants to manually test how a service works with real users before writing software, which type of MVP should it choose?",
+      "options": [
+        "Landing Page MVP",
+        "Concierge MVP",
+        "Prototype MVP",
+        "Full Commercial Release"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] Choosing the MVP type depends on the goal: a Landing Page tests demand, a Concierge MVP tests the service manually, and a Prototype tests user experience."
+    },
+    {
+      "question": "A smart headphones project sets a $100,000 crowdfunding goal and raises $90,000. What amount does the founder receive on Kickstarter versus Indiegogo (Flexible Funding)?",
+      "options": [
+        "$90,000 on Kickstarter and $0 on Indiegogo",
+        "$0 on Kickstarter and $90,000 on Indiegogo",
+        "$90,000 on both platforms",
+        "$0 on both platforms"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Kickstarter uses an All-or-Nothing model (raising $90k out of $100k yields $0), whereas Indiegogo's Flexible Funding allows the founder to keep the $90,000 raised."
+    },
+    {
+      "question": "If a startup has a Pre-money valuation of $1,000,000 and receives a $200,000 investment, what are the Post-money valuation and the investor's equity share?",
+      "options": [
+        "$1,200,000 Post-money valuation and 20% equity",
+        "$1,200,000 Post-money valuation and 16.6% equity",
+        "$800,000 Post-money valuation and 25% equity",
+        "$1,000,000 Post-money valuation and 16.6% equity"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Post-money = $1,000,000 + $200,000 = $1,200,000. The investor's equity share = $200,000 / $1,200,000 = 16.6%."
+    },
+    {
+      "question": "In a Facebook Ads Funnel, which sequence correctly pairs ad content with Cold, Warm, and Hot audiences?",
+      "options": [
+        "Discount (Cold) -> Intro video (Warm) -> Testimonial (Hot)",
+        "Intro video (Cold) -> Testimonial (Warm) -> Discount (Hot)",
+        "Testimonial (Cold) -> Discount (Warm) -> Intro video (Hot)",
+        "Discount (Cold) -> Testimonial (Warm) -> Intro video (Hot)"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] An effective Ads Funnel introduces the brand to Cold audiences with an intro video, builds trust with Warm audiences using testimonials, and converts Hot audiences with a discount offer."
+    },
+    {
+      "question": "A startup spends 2,000 EGP on ads to acquire 40 customers. Each customer spends 150 EGP per order and buys 4 times. What are CAC and LTV, and what does the golden rule indicate?",
+      "options": [
+        "CAC = 50 EGP, LTV = 600 EGP; profitable and scalable because LTV > CAC",
+        "CAC = 80 EGP, LTV = 150 EGP; unprofitable because CAC > LTV",
+        "CAC = 50 EGP, LTV = 150 EGP; break-even only",
+        "CAC = 600 EGP, LTV = 50 EGP; unprofitable because CAC > LTV"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 8] CAC = 2,000 / 40 = 50 EGP per customer. LTV = 150 × 4 = 600 EGP. According to the golden rule, since LTV (600) > CAC (50), the business is profitable and scalable."
+    },
+    {
+      "question": "According to Lecture 9 on Pitch Decks, which statement is considered a \"disaster\" on the Competition slide, and which Team-Idea pair is considered \"risky\"?",
+      "options": [
+        "Dividing direct vs indirect competitors; Strong team + average idea",
+        "Claiming \"We have no competitors\"; Average team + great idea",
+        "Comparing price and quality; Strong team + great idea",
+        "Analyzing indirect substitutes; Strong team + average idea"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Saying \"We have no competitors\" is a disaster that signals market ignorance, and the team golden rule states that an average team with a great idea is risky, whereas a strong team with an average idea is an opportunity."
+    }
+  ]
+}

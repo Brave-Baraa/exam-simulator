@@ -1,0 +1,391 @@
+{
+  "title": "Innovation and Entrepreneurship - Question Bank Part 1",
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "question": "Which of the following is considered an indirect competitor?",
+      "options": [
+        "Apple vs Samsung",
+        "Uber vs public transportation",
+        "Uber vs Careem",
+        "Netflix vs Blockbuster"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 4] Indirect competitors offer a different solution to the same customer problem, such as Uber competing with public transportation, whereas Uber vs Careem is direct competition."
+    },
+    {
+      "question": "Google Trends helps entrepreneurs to:",
+      "options": [
+        "Raise funding",
+        "Design products",
+        "Conduct interviews",
+        "Measure search interest trends"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 2] Google Trends is a market trend validation tool used to measure search interest, compare multiple ideas, detect upward or downward trends, and identify seasonal demand."
+    },
+    {
+      "question": "Which element of the Business Model Canvas answers the question: \"Why should customers choose your product?\"",
+      "options": [
+        "Value Proposition",
+        "Customer Segments",
+        "Key Partners",
+        "Channels"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 3] The Value Proposition is the most critical element of the Business Model Canvas because it explains why customers choose your product over competitors."
+    },
+    {
+      "question": "Government supports startups through:",
+      "options": [
+        "Branding only",
+        "Policies and regulations",
+        "Decorations",
+        "Salaries"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] Government policies and supportive regulations are one of the core components of the startup ecosystem that enable venture creation and growth."
+    },
+    {
+      "question": "On Kickstarter, if the goal is not reached:",
+      "options": [
+        "Full funds are taken",
+        "Partial funds are taken",
+        "The project is delayed",
+        "No funds are received"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 6] Kickstarter operates on an All-or-Nothing funding model, meaning the founder receives no funds at all if the target goal is not reached."
+    },
+    {
+      "question": "The most common reason for startup failure is:",
+      "options": [
+        "Too much funding",
+        "Global expansion",
+        "No real market need",
+        "Too many employees"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] Studies show that lack of a real market need is the primary and most common cause of startup failure."
+    },
+    {
+      "question": "Innovation may include:",
+      "options": [
+        "Improving user experience",
+        "Inventing something totally new only",
+        "Ignoring customer feedback",
+        "Increasing costs"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] Innovation does not always mean inventing something completely new; it may involve improving a business model, enhancing user experience, or redesigning an existing service."
+    },
+    {
+      "question": "Post-money valuation equals:",
+      "options": [
+        "Investment only",
+        "Pre-money + Investment",
+        "Revenue + Expenses",
+        "Pre-money - Investment"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 6] Post-money valuation is the company's value immediately after receiving funding, calculated using the formula: Post-money = Pre-money + Investment."
+    },
+    {
+      "question": "The first stage of startup funding is:",
+      "options": [
+        "Seed",
+        "IPO",
+        "Pre-seed",
+        "Series A"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Pre-seed is the earliest funding stage (idea or prototype phase), usually funded by founders, friends, or family before Seed and Series A."
+    },
+    {
+      "question": "The purpose of the pitch is to:",
+      "options": [
+        "Close the deal",
+        "Sell immediately",
+        "Show design",
+        "Start conversation"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 10] The goal of an elevator pitch is not to explain everything or close the deal immediately, but to grab attention, spark curiosity, and open the door for a longer conversation."
+    },
+    {
+      "question": "Too much information in a pitch causes:",
+      "options": [
+        "Clarity",
+        "Success",
+        "Confusion",
+        "Interest"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 9] Overcomplication and overloading a pitch with excessive details or jargon is a fatal mistake that undermines clarity and confuses investors."
+    },
+    {
+      "question": "Seasonal demand can be identified using:",
+      "options": [
+        "Google Trends",
+        "Brainstorming",
+        "Customer interviews",
+        "SCAMPER"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 2] Google Trends allows entrepreneurs to analyze time-based search behavior and determine whether demand is consistent, growing, or seasonal."
+    },
+    {
+      "question": "MVP stands for:",
+      "options": [
+        "Market Value Price",
+        "Minimum Viable Product",
+        "Major Venture Plan",
+        "Most Valuable Product"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 5] MVP stands for Minimum Viable Product—the simplest version of a product released with only core features to validate an idea with real users."
+    },
+    {
+      "question": "Venture Capital means:",
+      "options": [
+        "Government funding",
+        "Funding from individuals",
+        "Funding from investment firms",
+        "Small funding"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Venture Capital (VC) consists of specialized investment firms that invest large sums of money into promising, high-growth startups."
+    },
+    {
+      "question": "Ideal pitch timing is:",
+      "options": [
+        "5 minutes",
+        "2 minutes",
+        "30-45 seconds",
+        "10 seconds"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 10] While an elevator pitch spans 30–60 seconds, the ideal delivery timing is 30–45 seconds to remain crisp and persuasive."
+    },
+    {
+      "question": "A market gap refers to:",
+      "options": [
+        "Price wars",
+        "Underserved customers",
+        "Large companies",
+        "High competition"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 2] Market gaps are entrepreneurial opportunities found in underserved customer segments, untapped local markets, or overlooked demographic groups."
+    },
+    {
+      "question": "Technology startups usually target:",
+      "options": [
+        "Local markets only",
+        "Family customers only",
+        "Regional or global markets",
+        "One neighborhood"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 1] Unlike traditional businesses that mostly serve local markets, technology startups leverage scalability to target regional or global markets."
+    },
+    {
+      "question": "Angel investors usually invest during:",
+      "options": [
+        "Idea stage",
+        "Early growth stage",
+        "Closure stage",
+        "Expansion stage"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] In the startup funding progression, self-funding (bootstrapping) covers the Idea stage, Angel Investors typically enter during the Early Growth stage, and Venture Capital funds Expansion."
+    },
+    {
+      "question": "Which of the following is a disadvantage of Bootstrapping?",
+      "options": [
+        "No control",
+        "Many investors",
+        "Slow growth",
+        "Loss of ownership"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 6] Because bootstrapping relies only on personal savings and internal profits, its main disadvantages are slow growth and high personal financial risk."
+    },
+    {
+      "question": "The stage most critical for sustainability is:",
+      "options": [
+        "Logo design",
+        "Company name",
+        "Business model design",
+        "Idea only"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 3] Business model design is critical for long-term sustainability because it defines how the venture creates value, delivers it to customers, and generates economic returns."
+    },
+    {
+      "question": "Which of the following is NOT a core principle of Lean Startup?",
+      "options": [
+        "Data-driven decisions",
+        "Continuous experimentation",
+        "Building full products before testing",
+        "Reducing waste"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 5] Lean Startup principles focus on continuous experimentation, fast learning, data-driven decisions, and reducing waste—explicitly opposing building full products before validating demand."
+    },
+    {
+      "question": "A strong pitch should be:",
+      "options": [
+        "Technical",
+        "Clear and simple",
+        "Complex",
+        "Long"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 9] Investors buy clarity and confidence; strong pitches (like Airbnb's) keep the message clear, simple, and free from unnecessary complexity."
+    },
+    {
+      "question": "Focusing on solving the problem helps to:",
+      "options": [
+        "Meet market needs",
+        "Reduce demand",
+        "Increase risk",
+        "Increase costs"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] Adopting a problem-focused entrepreneurial mindset rather than focusing solely on the product helps ventures align with and meet real market needs."
+    },
+    {
+      "question": "Brainstorming focuses first on:",
+      "options": [
+        "Selecting one idea",
+        "Criticizing ideas",
+        "Quality over quantity",
+        "Generating many ideas"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 2] Brainstorming rules prioritize quantity over quality at the start, forbidding criticism so the group generates as many ideas as possible."
+    },
+    {
+      "question": "The biggest mistake in market slide is:",
+      "options": [
+        "Explaining behavior",
+        "Showing segments",
+        "Using unrealistic big numbers",
+        "Using data"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 9] Presenting huge, illogical market figures (e.g., claiming a $1 trillion market) without breaking down realistic achievable segments (TAM/SAM/SOM) is the biggest mistake on the market slide."
+    },
+    {
+      "question": "The first stage of the startup life cycle is:",
+      "options": [
+        "Growth",
+        "Funding",
+        "Expansion",
+        "Idea"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 1] The startup life cycle begins with the Idea stage, followed by Problem validation, Business model design, MVP development, Funding, Growth, and Expansion."
+    },
+    {
+      "question": "What does Product-Market Fit mean?",
+      "options": [
+        "Product pricing",
+        "Matching the product with market needs",
+        "Advertising",
+        "Selling only"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 7] Product-Market Fit means confirming that the product solves a real customer problem and effectively matches market needs, as Netflix did for movie watching."
+    },
+    {
+      "question": "An opportunity differs from an idea because it is:",
+      "options": [
+        "Untested",
+        "Creative",
+        "Risk-free",
+        "Validated by market demand"
+      ],
+      "answer": 3,
+      "explanation": "[Lecture 2] While an idea is an untested concept or assumption, an entrepreneurial opportunity is a real need validated through research and market demand."
+    },
+    {
+      "question": "A business becomes an opportunity when:",
+      "options": [
+        "It is creative",
+        "The founder likes the idea",
+        "Customers are willing to pay",
+        "It is technology-based"
+      ],
+      "answer": 2,
+      "explanation": "[Lecture 2] A key distinction between an idea and an opportunity is that an opportunity has real customers who are willing to pay for the solution."
+    },
+    {
+      "question": "The biggest risk in self-funding is:",
+      "options": [
+        "Personal financial loss",
+        "Losing employees",
+        "Higher taxes",
+        "Losing customers"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 6] Because bootstrapping relies on the founder's own personal savings, its major risk is high personal financial exposure and potential personal financial loss."
+    },
+    {
+      "question": "The startup ecosystem includes:",
+      "options": [
+        "Entrepreneurs only",
+        "Multiple interacting stakeholders",
+        "Investors only",
+        "Government agencies only"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] The startup ecosystem is a supportive environment made up of multiple interacting stakeholders: entrepreneurs, investors, incubators and accelerators, universities and research centers, government policies, and customers."
+    },
+    {
+      "question": "Weak teams often lead to:",
+      "options": [
+        "Business failure",
+        "Rapid expansion",
+        "Higher investor confidence",
+        "Guaranteed profitability"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] An incomplete or weak team is one of the primary reasons startups fail, as strong execution is essential for turning ideas into viable businesses."
+    },
+    {
+      "question": "Running out of cash despite having a high-quality product indicates a weakness in:",
+      "options": [
+        "Brand building",
+        "Cash flow management",
+        "Product innovation",
+        "Visual identity"
+      ],
+      "answer": 1,
+      "explanation": "[Lecture 1] Running out of cash is a leading cause of startup failure; when it happens despite a strong product, it points directly to weak cash flow and liquidity management."
+    },
+    {
+      "question": "In the startup life cycle, the problem validation stage comes directly after:",
+      "options": [
+        "Idea",
+        "Growth",
+        "Funding",
+        "Expansion"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] In the startup life cycle sequence, stage 1 (Idea) is followed directly by stage 2 (Problem validation) before designing the business model or building an MVP."
+    },
+    {
+      "question": "Focusing on the product without understanding the problem leads to:",
+      "options": [
+        "Lack of real market demand",
+        "Strong customer demand",
+        "Faster access to funding",
+        "Immediate global expansion"
+      ],
+      "answer": 0,
+      "explanation": "[Lecture 1] Focusing solely on building a product without deeply understanding and validating the customer problem frequently results in building something with no real market demand."
+    }
+  ]
+}
